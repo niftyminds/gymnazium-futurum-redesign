@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="cs">
+<head>
+	<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	
+            <script>
+                var dynamicCookiesBarData = {"autoshow":"1","ajax_url":"https:\/\/gymnaziumfuturum.cz\/wp-admin\/admin-ajax.php","ajax_nonce":"58e0ce3243","services_version":"JTdBnkUmpseM2cKkRucK","services":[{"category":"marketing","id":"google_ads","code4head_accepted":"<!-- Google tag (gtag.js) -->\n<script async src=\"https:\/\/www.googletagmanager.com\/gtag\/js?id=AW-16557426062\">\n<\/script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n  gtag('config', 'AW-16557426062');\n<\/script>","code4body_accepted":"","code4head_denied":"","code4body_denied":""},{"category":"technical","id":"google_recaptcha","code4head_accepted":"","code4body_accepted":"","code4head_denied":"","code4body_denied":""},{"category":"technical","id":"google_tag_manager","code4head_accepted":"<!-- Google Tag Manager -->\n  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n  'https:\/\/www.googletagmanager.com\/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n  })(window,document,'script','dataLayer','GTM-N54VG3SQ');<\/script>\n<!-- End Google Tag Manager -->","code4body_accepted":"<!-- Google Tag Manager (noscript) -->\n  <noscript><iframe src=\"https:\/\/www.googletagmanager.com\/ns.html?id=GTM-N54VG3SQ\"\n  height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"><\/iframe><\/noscript>\n<!-- End Google Tag Manager (noscript) -->","code4head_denied":"","code4body_denied":""},{"category":"analytic","id":"google_analytics","code4head_accepted":"<script async src=\"https:\/\/www.googletagmanager.com\/gtag\/js?id=UA-151650020-1\"><\/script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n  gtag('config', 'UA-151650020-1');\n<\/script>","code4body_accepted":"","code4head_denied":"","code4body_denied":""},{"category":"marketing","id":"facebook_pixel","code4head_accepted":"<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https:\/\/connect.facebook.net\/en_US\/fbevents.js';);\nfbq('init', '1406371373393214');\nfbq('track', 'PageView');\n<\/script>\n<noscript><img height=\"1\" width=\"1\" style=\"display:none\"\nsrc=\"https:\/\/www.facebook.com\/tr?id=1406371373393214&ev=PageView&noscript=1\";\n\/><\/noscript>\n<!-- End Meta Pixel Code -->","code4body_accepted":"","code4head_denied":"<meta name=\"facebook-domain-verification\" content=\"g3gypkp1gxgl1f7m44w2u71st0ljlz\" \/>","code4body_denied":""}],"services_config4gtm":[{"id":"google_analytics","gtm_id":["ua","gaawc","gaawe","ga"],"gtm_src_identification":["google-analytics.com"],"gtm_code_identification":["google-analytics.com","gtag(","ga("]},{"id":"google_tag_manager","gtm_id":[],"gtm_src_identification":["googletagmanager.com"],"gtm_code_identification":["googletagmanager.com"]},{"id":"google_ads","gtm_id":["awct","sp"],"gtm_src_identification":["googleadservices.com"],"gtm_code_identification":["gtag","googleadservices.com"]},{"id":"google_recaptcha","gtm_id":[],"gtm_src_identification":["google.com\/recaptcha","gstatic.com\/recaptcha"],"gtm_code_identification":["google.com\/recaptcha","gstatic.com\/recaptcha","grecaptcha"]},{"id":"youtube","gtm_id":[],"gtm_src_identification":[],"gtm_code_identification":[]},{"id":"sklik","gtm_id":[],"gtm_src_identification":["c.imedia.cz","seznam.cz"],"gtm_code_identification":["c.imedia.cz","seznam_retargeting_id","seznam.cz"]},{"id":"smartlook","gtm_id":[],"gtm_src_identification":["smartlook.com"],"gtm_code_identification":["smartlook.com"]},{"id":"smartsupp","gtm_id":[],"gtm_src_identification":["smartsuppchat.com"],"gtm_code_identification":["smartsuppchat.com"]},{"id":"feedyou","gtm_id":[],"gtm_src_identification":["feedyou.ai"],"gtm_code_identification":["feedyou.ai"]},{"id":"facebook_pixel","gtm_id":[],"gtm_src_identification":["connect.facebook.net"],"gtm_code_identification":["connect.facebook.net","fbq("]},{"id":"hotjar","gtm_id":["hjtc"],"gtm_src_identification":["hotjar.com"],"gtm_code_identification":["hotjar.com"]},{"id":"clarity","gtm_id":[],"gtm_src_identification":["clarity.ms"],"gtm_code_identification":["clarity.ms"]},{"id":"leady","gtm_id":[],"gtm_src_identification":["leady.com"],"gtm_code_identification":["leady.com"]},{"id":"linkedin_insight_tag","gtm_id":["bzi"],"gtm_src_identification":["insight.min.js","insight.old.min.js","licdn.com"],"gtm_code_identification":["li.lms-analytics\/insight.min.js","insight.old.min.js","licdn.com"]},{"id":"mouseflow","gtm_id":[],"gtm_src_identification":["mouseflow.com"],"gtm_code_identification":["mouseflow.com"]}],"gtm_direct":"1","is_multisite":"0","multisite_individual_config":"0","url_passthrough":"0","ads_data_redaction":"0","privacy_policy_page_url":"https:\/\/gymnaziumfuturum.cz\/zasady-zpracovani-osobnich-udaju\/"};
+                ﻿"use strict";function DynamicCookiesBar(){this.cookiesTool=Cookies,this.DOMLoaded=!1,this.allowedServicesScriptsCount=0,this.allowedLoadedServicesScriptsCount=0,this.allowedScriptsAddingFinished=!1,this.scriptsLoadedCallbackExecuted=!1,this.scripts_loaded_callback=function(e){},this.jsInsertBeforeCache=null,this.nativeGTMBlocked=!1,Array.isArray(this.loaded)&&this.loaded.length?console.log(this.loaded):this.loaded=[],this.init=function(){var e=this.loadConfig();if(window.dataLayer=window.dataLayer||[],window.gtag=function(){dataLayer.push(arguments)},"function"==typeof gtag){if(0==e.consent)gtag("consent","default",{ad_personalization:"denied",ad_storage:"denied",ad_user_data:"denied",analytics_storage:"denied",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted",wait_for_update:500}),1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!0),1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!0);else if("all"==e.consent)gtag("consent","default",{ad_personalization:"granted",ad_storage:"granted",ad_user_data:"granted",analytics_storage:"granted",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted",wait_for_update:500}),1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!1),1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!1);else if("necessary"==e.consent)gtag("consent","default",{ad_personalization:"denied",ad_storage:"denied",ad_user_data:"denied",analytics_storage:"denied",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted",wait_for_update:500}),1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!0),1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!0);else if("custom"==e.consent){var t=e.config,a="denied",o="denied";t.includes("google_ads")&&(a="granted"),t.includes("google_analytics")&&(o="granted"),gtag("consent","default",{ad_personalization:a,ad_storage:a,ad_user_data:a,analytics_storage:o,functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted",wait_for_update:500}),1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!0),1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!0)}else"none"==e.consent?(gtag("consent","default",{ad_personalization:"denied",ad_storage:"denied",ad_user_data:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"denied",wait_for_update:500}),1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!0),1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!0)):(gtag("consent","default",{ad_personalization:"denied",ad_storage:"denied",ad_user_data:"denied",analytics_storage:"denied",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted",wait_for_update:500}),1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!0),1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!0))}var n=0,i=0;if(void 0!==s);else var s={};for(var d=0;d<dynamicCookiesBarData.services.length;d++)("google_tag_manager"===dynamicCookiesBarData.services[d].id||"google_ads"===dynamicCookiesBarData.services[d].id||"google_analytics"===dynamicCookiesBarData.services[d].id)&&(s[dynamicCookiesBarData.services[d].id]=d);void 0!==s.google_analytics&&(this.loadScript(dynamicCookiesBarData.services[s.google_analytics].code4head_accepted,"head",e),this.loadScript(dynamicCookiesBarData.services[s.google_analytics].code4body_accepted,"body",e),this.loaded.push(dynamicCookiesBarData.services[s.google_analytics].id),n=1),void 0!==s.google_tag_manager&&(this.loadScript(dynamicCookiesBarData.services[s.google_tag_manager].code4head_accepted,"head",e),this.loadScript(dynamicCookiesBarData.services[s.google_tag_manager].code4body_accepted,"body",e),this.loaded.push(dynamicCookiesBarData.services[s.google_tag_manager].id)),void 0!==s.google_ads&&(this.loadScript(dynamicCookiesBarData.services[s.google_ads].code4head_accepted,"head",e),this.loadScript(dynamicCookiesBarData.services[s.google_ads].code4body_accepted,"body",e),this.loaded.push(dynamicCookiesBarData.services[s.google_ads].id),i=1),"1"==dynamicCookiesBarData.autoshow&&dynamicCookiesBarData.services.length>0&&e.version!=dynamicCookiesBarData.services_version||this.loadAllowedScripts(),this.initEvents()},this.init()}if(!function(e,t){var a,o;"object"==typeof exports&&"undefined"!=typeof module?module.exports=t():"function"==typeof define&&define.amd?define(t):(a=(e=e||self).Cookies,(o=e.Cookies=t()).noConflict=function(){return e.Cookies=a,o})}(void 0,function(){function e(e){for(var t=1;t<arguments.length;t++){var a=arguments[t];for(var o in a)e[o]=a[o]}return e}return function t(a,o){function n(t,n,i){if("undefined"!=typeof document){"number"==typeof(i=e({},o,i)).expires&&(i.expires=new Date(Date.now()+864e5*i.expires)),i.expires&&(i.expires=i.expires.toUTCString()),t=encodeURIComponent(t).replace(/%(2[346B]|5E|60|7C)/g,decodeURIComponent).replace(/[()]/g,escape);var s="";for(var d in i)i[d]&&(s+="; "+d,!0!==i[d]&&(s+="="+i[d].split(";")[0]));return document.cookie=t+"="+a.write(n,t)+s}}return Object.create({set:n,get:function e(t){if("undefined"!=typeof document&&(!arguments.length||t)){for(var o=document.cookie?document.cookie.split("; "):[],n={},i=0;i<o.length;i++){var s=o[i].split("="),d=s.slice(1).join("=");try{var r=decodeURIComponent(s[0]);if(n[r]=a.read(d,r),t===r)break}catch(c){}}return t?n[t]:n}},remove:function t(a,o){n(a,"",e({},o,{expires:-1}))},withAttributes:function a(o){return t(this.converter,e({},this.attributes,o))},withConverter:function a(o){return t(e({},this.converter,o),this.attributes)}},{attributes:{value:Object.freeze(o)},converter:{value:Object.freeze(a)}})}({read:function e(t){return'"'===t[0]&&(t=t.slice(1,-1)),t.replace(/(%[\dA-F]{2})+/gi,decodeURIComponent)},write:function e(t){return encodeURIComponent(t).replace(/%(2[346BF]|3[AC-F]|40|5[BDE]|60|7[BCD])/g,decodeURIComponent)}},{path:"/"})}),DynamicCookiesBar.prototype.initEvents=function(){var e=this;document.addEventListener("DOMContentLoaded",function(t){e.DOMLoaded=!0,void 0!==document.getElementById("dcb-more-info-link")&&null!=document.getElementById("dcb-more-info-link")&&document.getElementById("dcb-more-info-link").addEventListener("click",function(e){e.preventDefault(),e.stopImmediatePropagation(),document.getElementById("dcb-more-info-link").style.display="none";var t=document.getElementById("dcb-show-more");return"show"===t.className?t.className="":t.className="show",!1}),document.getElementById("dcb-action-agree-all1").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.saveConfig(!0,!1),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:"granted",ad_personalization:"granted",ad_storage:"granted",analytics_storage:"granted",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted"}),window.dataLayer.push({event:"update_consent"})),"function"==typeof smartsupp&&(smartsupp("analyticsConsent",!0),smartsupp("marketingConsent",!0)),"function"==typeof fbq&&fbq("consent","grant"),e.hide(),!1}),document.getElementById("dcb-action-agree-all2").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.saveConfig(!0,!1),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:"granted",ad_personalization:"granted",ad_storage:"granted",analytics_storage:"granted",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted"}),window.dataLayer.push({event:"update_consent"})),"function"==typeof smartsupp&&(smartsupp("analyticsConsent",!0),smartsupp("marketingConsent",!0)),"function"==typeof fbq&&fbq("consent","grant"),e.hide(),!1}),null!=document.getElementById("dcb-action-only-neccessary1")&&(document.getElementById("dcb-action-only-neccessary1").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.saveConfig(!1,!0),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:"denied",ad_personalization:"denied",ad_storage:"denied",analytics_storage:"denied",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted"}),window.dataLayer.push({event:"update_consent"})),"function"==typeof smartsupp&&(smartsupp("analyticsConsent",!1),smartsupp("marketingConsent",!1)),"function"==typeof fbq&&fbq("consent","revoke"),e.hide(),!1}),document.getElementById("dcb-action-only-neccessary2").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.saveConfig(!1,!0),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:"denied",ad_personalization:"denied",ad_storage:"denied",analytics_storage:"denied",functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted"}),window.dataLayer.push({event:"update_consent"})),"function"==typeof smartsupp&&(smartsupp("analyticsConsent",!1),smartsupp("marketingConsent",!1)),"function"==typeof fbq&&fbq("consent","revoke"),e.hide(),!1})),null!=document.getElementById("dcb-action-deny-all1")&&(document.getElementById("dcb-action-deny-all1").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.denyAll(),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:"denied",ad_personalization:"denied",ad_storage:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"denied"}),window.dataLayer.push({event:"update_consent"})),"function"==typeof smartsupp&&(smartsupp("analyticsConsent",!1),smartsupp("marketingConsent",!1)),"function"==typeof fbq&&fbq("consent","revoke"),e.hide(),!1}),document.getElementById("dcb-action-deny-all2").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.denyAll(),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:"denied",ad_personalization:"denied",ad_storage:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"denied"}),window.dataLayer.push({event:"update_consent"})),"function"==typeof smartsupp&&(smartsupp("analyticsConsent",!1),smartsupp("marketingConsent",!1)),"function"==typeof fbq&&fbq("consent","revoke"),e.hide(),!1})),document.getElementById("dcb-action-settings1").addEventListener("click",function(e){return e.preventDefault(),e.stopImmediatePropagation(),document.getElementById("dynamic-cookies-bar-intro").style.display="none",document.getElementById("dynamic-cookies-bar-config").style.display="block",document.getElementById("dynamic-cookies-bar-icon").style.display="none",!1}),document.getElementById("dcb-action-settings2").addEventListener("click",function(e){return e.preventDefault(),e.stopImmediatePropagation(),document.getElementById("dynamic-cookies-bar-intro").style.display="none",document.getElementById("dynamic-cookies-bar-config").style.display="block",document.getElementById("dynamic-cookies-bar-icon").style.display="none",!1}),document.getElementById("dcb-action-save-config").addEventListener("click",function(t){return t.preventDefault(),t.stopImmediatePropagation(),e.saveConfig(!1,!1),e.hide(),!1}),document.getElementById("dcb-action-config-back").addEventListener("click",function(e){return e.preventDefault(),e.stopImmediatePropagation(),document.getElementById("dynamic-cookies-bar-intro").style.display="block",document.getElementById("dynamic-cookies-bar-config").style.display="none",document.getElementById("dynamic-cookies-bar-icon").style.display="",!1});var a=document.getElementsByClassName("dcb-tabs-menu-link");if(a.length>0)for(var o=0;o<a.length;o++)a[o].addEventListener("click",function(e){e.preventDefault(),e.stopImmediatePropagation();for(var t=document.getElementsByClassName("dcb-tabs-menu-link"),a=0;a<t.length;a++)t[a].className="dcb-tabs-menu-link";this.className="dcb-tabs-menu-link dcb-tabs-menu-link-active";var o=this.getAttribute("href").replace("#","");t=document.getElementsByClassName("dcb-tab");for(var a=0;a<t.length;a++)t[a].className="dcb-tab";return document.getElementById(o).className="dcb-tab dcb-tab-active",!1});var n=document.getElementsByClassName("dcb-switch");if(n.length>0)for(var o=0;o<n.length;o++)n[o].addEventListener("click",function(e){return e.preventDefault(),e.stopImmediatePropagation(),this.className.indexOf("on")>-1?this.className="dcb-switch":this.className="dcb-switch on",!1});var i=e.loadConfig();if(null!==i.config&&i.config.length>0)for(var o=0;o<n.length;o++)for(var s=i.config.split("|"),d=0;d<s.length;d++)n[o].dataset.serviceid==s[d]&&(n[o].className="dcb-switch on");if("1"==dynamicCookiesBarData.autoshow&&dynamicCookiesBarData.services.length>0&&i.version!=dynamicCookiesBarData.services_version){var r=!0,c=document.getElementsByClassName("dcb-privacy-policy-text");null!=c&&c.length>0&&(r=!1),null!=dynamicCookiesBarData.privacy_policy_page_url&&dynamicCookiesBarData.privacy_policy_page_url.length>0&&0==window.location.toString().toLowerCase().indexOf(dynamicCookiesBarData.privacy_policy_page_url.toLowerCase())&&(r=!1),"none"==i.consent&&(r=!1),r&&e.openConfig()}else e.executeScriptsLoadedCallback()})},DynamicCookiesBar.prototype.executeScriptsLoadedCallback=function(){var e=this,t=e.loadConfig();e.allowedScriptsAddingFinished&&!e.scriptsLoadedCallbackExecuted&&e.allowedServicesScriptsCount==e.allowedLoadedServicesScriptsCount&&null!=e.scripts_loaded_callback&&null!==t.config&&(e.scriptsLoadedCallbackExecuted=!0,e.scripts_loaded_callback(t.config.split("|")))},DynamicCookiesBar.prototype.loadAllowedScripts=function(){var e=this,t=window.location.toString().indexOf("dcbdebug")>0,a=e.loadConfig();if(null!==a.config&&a.config.length>0){var o=a.config.split("|");t&&console.log("ALLOWED SERVICES: "+a.config);for(var n=!1,i=0;i<o.length;i++)if("google_tag_manager"==o[i]){n=!0;break}if(n){var s=dynamicCookiesBarData.services_config4gtm;t&&(console.log("GTM functionality enabled"),console.log("GTM services config:"),console.log(s)),window.dataLayer=window.dataLayer||[];for(var d=[],i=0;i<dynamicCookiesBarData.services.length;i++){for(var r=!1,c=0;c<o.length;c++)dynamicCookiesBarData.services[i].id==o[c]&&(r=!0);if(!r)for(var l=0;l<s.length;l++)dynamicCookiesBarData.services[i].id==s[l].id&&s[l].gtm_id.length>0&&(d=d.concat(s[l].gtm_id))}d.length>0&&dataLayer.push({"gtm.blocklist":d}),t&&(console.log("GTM tag ids to block by dataLayer config:"),console.log(d),console.log("---------------------------------------------------------------")),Node.prototype.insertBefore=(null==e.jsInsertBeforeCache&&(e.jsInsertBeforeCache=Node.prototype.insertBefore),function(o){var n=!0;if(null!=o&&"script"==o.nodeName.toString().toLowerCase()){n=!1;var i=dynamicCookiesBarData.services_config4gtm,s="";if(t&&(console.log("JS INSERT BEFORE CALL FOR SCRIPT TAG"),console.log("SCRIPT"),console.log(o),console.log("SRC"),console.log(o.src),console.log("INNER HTML"),console.log(o.innerHTML)),null!=o.src&&o.src.length>0)for(var d=0;d<i.length;d++)for(var r=0;r<i[d].gtm_src_identification.length;r++){var c=i[d].gtm_src_identification[r];if(o.src.indexOf(c)>=0){s=i[d].id;break}}if(null!=o.innerHTML&&o.innerHTML.length>0)for(var d=0;d<i.length;d++)for(var r=0;r<i[d].gtm_code_identification.length;r++){var c=i[d].gtm_code_identification[r];if(o.innerHTML.indexOf(c)>=0){s=i[d].id;break}}if(s.length>0)for(var l=a.config.split("|"),d=0;d<l.length;d++)s==l[d]&&(n=!0);else n=!0;t&&(console.log("FOUND SERVICE: "+(s.length>0?s:"NOT FOUND")),console.log("ALLOW EXECUTION: "+(n?"YES":"NO")),console.log("---------------------------------------------------------------"))}if(!n)return!1;var g=e.jsInsertBeforeCache.apply(this,arguments);return g})}for(var g=0,p=0,i=0;i<dynamicCookiesBarData.services.length;i++){"facebook_pixel"==dynamicCookiesBarData.services[i].id&&"function"==typeof fbq&&fbq("consent","revoke");for(var r=!1,c=0;c<o.length;c++)dynamicCookiesBarData.services[i].id==o[c]&&(r=!0);r&&!this.loaded.includes(dynamicCookiesBarData.services[i].id)?("google_tag_manager"!==dynamicCookiesBarData.services[i].id&&"google_ads"!==dynamicCookiesBarData.services[i].id&&"google_analytics"!==dynamicCookiesBarData.services[i].id&&("google_tag_manager"==dynamicCookiesBarData.services[i].id&&"1"==dynamicCookiesBarData.gtm_direct?e.nativeGTMBlocked?(e.nativeGTMBlocked=!1,e.loadScript(dynamicCookiesBarData.services[i].code4head_accepted,"head",a),e.loadScript(dynamicCookiesBarData.services[i].code4body_accepted,"body",a),this.loaded.push(dynamicCookiesBarData.services[i].id)):(e.loadScript(dynamicCookiesBarData.services[i].code4body_accepted,"body",a),this.loaded.push(dynamicCookiesBarData.services[i].id)):(e.loadScript(dynamicCookiesBarData.services[i].code4head_accepted,"head",a),e.loadScript(dynamicCookiesBarData.services[i].code4body_accepted,"body",a),this.loaded.push(dynamicCookiesBarData.services[i].id))),"google_analytics"==dynamicCookiesBarData.services[i].id&&(g=1),"google_ads"==dynamicCookiesBarData.services[i].id&&(p=1)):"google_tag_manager"!==dynamicCookiesBarData.services[i].id&&"google_ads"!==dynamicCookiesBarData.services[i].id&&"google_analytics"!==dynamicCookiesBarData.services[i].id&&(e.loadScript(dynamicCookiesBarData.services[i].code4head_denied,"head",a),e.loadScript(dynamicCookiesBarData.services[i].code4body_denied,"body",a),this.loaded.push(dynamicCookiesBarData.services[i].id))}1==p&&("function"==typeof gtag&&1==dynamicCookiesBarData.ads_data_redaction&&gtag("set","ads_data_redaction",!1),1==g&&"function"==typeof gtag&&1==dynamicCookiesBarData.url_passthrough&&gtag("set","url_passthrough",!1))}e.allowedScriptsAddingFinished=!0},DynamicCookiesBar.prototype.loadScript=function(e,t,a){var o=this;for(e=e.replace(/<!--[\s\S]*?-->/g,"");e.indexOf("<script>")>-1;)e=e.replace("<script>",'<script type="text/javascript">');if(e.length>0){for(var n=/<script?\b[^>]*>([\s\S]*?)<\/script>/,i=RegExp('<script?\\w+(?:\\s+(?:src="([^"]*)")|[^\\s>]+|\\s+)*>',"gi");s=n.exec(e);){if(null!=s[1]&&s[1].length>0){var s,d,r=s[1],c=document.createElement("script"),l=document.createTextNode(r);c.appendChild(l),"head"==t?document.getElementsByTagName("head")[0].appendChild(c):o.DOMLoaded?document.getElementById("dynamic-cookies-bar-loaded-scripts").appendChild(c):document.addEventListener("DOMContentLoaded",function(e){document.getElementById("dynamic-cookies-bar-loaded-scripts").appendChild(c)})}else if(null!=s[0]&&s[0].length>0){for(;d=i.exec(s[0]);)if(null!=d[1]&&d[1].length>0){var g=d[1];o.allowedServicesScriptsCount++;var c=document.createElement("script");c.src=g,c.onload=function(){o.allowedLoadedServicesScriptsCount++,o.executeScriptsLoadedCallback()},"head"==t?document.getElementsByTagName("head")[0].appendChild(c):o.DOMLoaded?document.getElementById("dynamic-cookies-bar-loaded-scripts").appendChild(c):document.addEventListener("DOMContentLoaded",function(e){document.getElementById("dynamic-cookies-bar-loaded-scripts").appendChild(c)})}}e=e.replace(s[0],"")}e.length>0&&(o.DOMLoaded?document.getElementById("dynamic-cookies-bar-loaded-scripts").innerHTML+=e:document.addEventListener("DOMContentLoaded",function(t){document.getElementById("dynamic-cookies-bar-loaded-scripts").innerHTML+=e}))}},DynamicCookiesBar.prototype.saveConfig=function(e,t){var a="",o=dynamicCookiesBarData.services_version;if(e)for(var n=0;n<dynamicCookiesBarData.services.length;n++)a+=a.length>0?"|":"",a+=dynamicCookiesBarData.services[n].id;else if(t)for(var n=0;n<dynamicCookiesBarData.services.length;n++)"technical"==dynamicCookiesBarData.services[n].category&&(a+=a.length>0?"|":"",a+=dynamicCookiesBarData.services[n].id);else{for(var i=0,n=0;n<dynamicCookiesBarData.services.length;n++)"technical"==dynamicCookiesBarData.services[n].category&&(a+=a.length>0?"|":"",a+=dynamicCookiesBarData.services[n].id);var s=document.getElementsByClassName("dcb-switch");if(s.length>0){for(var n=0;n<s.length;n++)s[n].className.indexOf("on")>-1&&(a+=a.length>0?"|":"",a+=s[n].dataset.serviceid);i=1}var d=a,r="denied",c="denied";d.includes("google_ads")&&(r="granted"),d.includes("google_analytics")&&(c="granted"),"function"==typeof gtag&&(gtag("consent","update",{ad_user_data:r,ad_personalization:r,ad_storage:r,analytics_storage:c,functionality_storage:"granted",personalization_storage:"granted",security_storage:"granted"}),window.dataLayer.push({event:"update_consent"})),d.includes("facebook_pixel")||"function"!=typeof fbq||fbq("consent","revoke")}this.saveConsentLog(a);var l="localStorage";"1"==dynamicCookiesBarData.is_multisite&&"0"==dynamicCookiesBarData.multisite_individual_config&&(l="cookies"),"localStorage"==l&&window.localStorage?(localStorage.setItem("dcb_dsv",o),localStorage.setItem("dcb_config",a),e?localStorage.setItem("dcb_consent","all"):t?localStorage.setItem("dcb_consent","necessary"):1==i?localStorage.setItem("dcb_consent","custom"):localStorage.setItem("dcb_consent","none")):(o=this.cookiesTool.set("dcb_dsv",o,{expires:365,domain:this.getDomain()}),a=this.cookiesTool.set("dcb_config",a,{expires:365,domain:this.getDomain()}),consent=e?this.cookiesTool.set("dcb_consent","all",{expires:365,domain:this.getDomain()}):this.cookiesTool.set("dcb_consent","necessary",{expires:365,domain:this.getDomain()})),this.loadAllowedScripts(),this.executeScriptsLoadedCallback(),null!=_dcb&&null!=_dcb.consent_callback&&_dcb.consent_callback(a.split("|"))},DynamicCookiesBar.prototype.getDomain=function(){var e=window.location.host.split(".");return e[e.length-2]+"."+e[e.length-1]},DynamicCookiesBar.prototype.loadConfig=function(){var e="",t="",a="localStorage";return"1"==dynamicCookiesBarData.is_multisite&&"0"==dynamicCookiesBarData.multisite_individual_config&&(a="cookies"),"localStorage"==a&&window.localStorage?null!=localStorage.getItem("dcb_dsv")&&(t=localStorage.getItem("dcb_dsv"),e=localStorage.getItem("dcb_config"),consent=localStorage.getItem("dcb_consent"),void 0===localStorage.getItem("dcb_consent")&&(consent=0)):null!=this.cookiesTool.get("dcb_dsv",{domain:this.getDomain()})&&(t=this.cookiesTool.get("dcb_dsv",{domain:this.getDomain()}),e=this.cookiesTool.get("dcb_config",{domain:this.getDomain()}),consent=this.cookiesTool.get("dcb_consent",{domain:this.getDomain()}),void 0===this.cookiesTool.get("dcb_consent",{domain:this.getDomain()})&&(consent=0)),"undefined"==typeof consent&&(consent=0),{version:t,config:e,consent:consent}},DynamicCookiesBar.prototype.denyAll=function(){var e,t="localStorage";return"1"==dynamicCookiesBarData.is_multisite&&"0"==dynamicCookiesBarData.multisite_individual_config&&(t="cookies"),this.removeAllCookies(),null!=window.localStorage&&(e=localStorage.getItem("dcb_dsv"),window.localStorage.clear(),localStorage.setItem("dcb_config",""),localStorage.setItem("dcb_dsv",e)),null!=window.sessionStorage&&(e=this.cookiesTool.get("dcb_dsv",{domain:this.getDomain()}),window.sessionStorage.clear(),this.cookiesTool.set("dcb_config","",{expires:365,domain:this.getDomain()}),this.cookiesTool.set("dcb_dsv",e,{expires:365,domain:this.getDomain()})),"localStorage"==t&&window.localStorage?localStorage.setItem("dcb_consent","none"):this.cookiesTool.set("dcb_consent","none",{expires:365,domain:this.getDomain()}),this.loadAllowedScripts(),this.executeScriptsLoadedCallback(),!0},DynamicCookiesBar.prototype.removeAllCookies=function(){if(null==document.cookie)return!1;if(null!=this.cookiesTool.get()){var e=Object.keys(Cookies.get());if(null!=e&&e.length>0)for(var t=0;t<e.length;t++)("dcb_config"!==e[t]||"dcb_consent"!==e[t]||"dcb_dsv"!==e[t])&&(this.cookiesTool.remove(e[t],{path:""}),this.cookiesTool.remove(e[t],{path:"",domain:window.location.host}),this.cookiesTool.remove(e[t],{path:"",domain:"."+window.location.host}),this.cookiesTool.remove(e[t],{path:"/"}),this.cookiesTool.remove(e[t],{path:"/",domain:window.location.host}),this.cookiesTool.remove(e[t],{path:"/",domain:"."+window.location.host}))}return!0},DynamicCookiesBar.prototype.saveConsentLog=function(e){var t=new FormData;t.append("action","frontend_save_consent_log"),t.append("nonce",dynamicCookiesBarData.ajax_nonce),t.append("url",window.location.toString()),t.append("services",e);var a=new XMLHttpRequest;a.onreadystatechange=function(){4==a.readyState&&a.status},a.open("post",dynamicCookiesBarData.ajax_url),a.send(t)},DynamicCookiesBar.prototype.openConfig=function(){document.getElementById("dynamic-cookies-bar").style.display="block",document.getElementById("dynamic-cookies-bar-intro").style.display="block",document.getElementById("dynamic-cookies-bar-config").style.display="none",null!=document.getElementById("dynamic-cookies-bar-overlay")&&(document.getElementById("dynamic-cookies-bar-overlay").style.display="block")},DynamicCookiesBar.prototype.open_config=DynamicCookiesBar.prototype.openConfig,DynamicCookiesBar.prototype.hide=function(){document.getElementById("dynamic-cookies-bar").style.display="none",document.getElementById("dynamic-cookies-bar-intro").style.display="none",document.getElementById("dynamic-cookies-bar-config").style.display="none",null!=document.getElementById("dynamic-cookies-bar-overlay")&&(document.getElementById("dynamic-cookies-bar-overlay").style.display="none")},null==_dcb)var _dcb=new DynamicCookiesBar;else{var e=_dcb;_dcb=new DynamicCookiesBar,null!=e.scripts_loaded_callback&&(_dcb.scripts_loaded_callback=e.scripts_loaded_callback)} /*! js-cookie v3.0.1 | MIT */ 
+            </script>
+            <meta name='robots' content='noindex, follow' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v21.1 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Stránka nenalezena - Gymnázium Futurum</title>
+	<meta property="og:locale" content="cs_CZ" />
+	<meta property="og:title" content="Stránka nenalezena - Gymnázium Futurum" />
+	<meta property="og:site_name" content="Gymnázium Futurum" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://gymnaziumfuturum.cz/#website","url":"https://gymnaziumfuturum.cz/","name":"Gymnázium Futurum","description":"Střední pedagogická škola Futurum je otevřená, živá, moderní a stále se rozvíjející škola s rodinnou atmosférou.","publisher":{"@id":"https://gymnaziumfuturum.cz/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://gymnaziumfuturum.cz/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"cs"},{"@type":"Organization","@id":"https://gymnaziumfuturum.cz/#organization","name":"Gymnázium Futurum","url":"https://gymnaziumfuturum.cz/","logo":{"@type":"ImageObject","inLanguage":"cs","@id":"https://gymnaziumfuturum.cz/#/schema/logo/image/","url":"https://gymnaziumfuturum.cz/wp-content/uploads/2020/02/Gymnazium_Futurum_Logo_Modre-Modre.svg","contentUrl":"https://gymnaziumfuturum.cz/wp-content/uploads/2020/02/Gymnazium_Futurum_Logo_Modre-Modre.svg","width":186,"height":52,"caption":"Gymnázium Futurum"},"image":{"@id":"https://gymnaziumfuturum.cz/#/schema/logo/image/"}}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="alternate" type="application/rss+xml" title="Gymnázium Futurum &raquo; RSS zdroj" href="https://gymnaziumfuturum.cz/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Gymnázium Futurum &raquo; RSS komentářů" href="https://gymnaziumfuturum.cz/comments/feed/" />
+<link rel='stylesheet' id='datepicker-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/assets/css/datepicker.min.css?ver=6.4.7' type='text/css' media='all' />
+<link rel='stylesheet' id='banner-absolventi-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/banner-absolventi/banner.css?ver=6.4.7' type='text/css' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.4' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.7.4' type='text/css' media='all' />
+<link rel='stylesheet' id='dynamic-cookies-bar-pro-frontend-styles-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/dynamic-cookies-bar-pro/includes/public/assets/css/public.min.css?ver=20240520082110' type='text/css' media='all' />
+<link rel='stylesheet' id='hello-elementor-theme-style-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor/theme.min.css?ver=2.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='hello-elementor-child-style-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/style.css?ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='hello-elementor-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor/style.min.css?ver=2.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.23.0' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/css/frontend-lite.min.css?ver=3.16.0' type='text/css' media='all' />
+<style id='elementor-frontend-inline-css' type='text/css'>
+@-webkit-keyframes ha_fadeIn{0%{opacity:0}to{opacity:1}}@keyframes ha_fadeIn{0%{opacity:0}to{opacity:1}}@-webkit-keyframes ha_zoomIn{0%{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}50%{opacity:1}}@keyframes ha_zoomIn{0%{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}50%{opacity:1}}@-webkit-keyframes ha_rollIn{0%{opacity:0;-webkit-transform:translate3d(-100%,0,0) rotate3d(0,0,1,-120deg);transform:translate3d(-100%,0,0) rotate3d(0,0,1,-120deg)}to{opacity:1}}@keyframes ha_rollIn{0%{opacity:0;-webkit-transform:translate3d(-100%,0,0) rotate3d(0,0,1,-120deg);transform:translate3d(-100%,0,0) rotate3d(0,0,1,-120deg)}to{opacity:1}}@-webkit-keyframes ha_bounce{0%,20%,53%,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}40%,43%{-webkit-transform:translate3d(0,-30px,0) scaleY(1.1);transform:translate3d(0,-30px,0) scaleY(1.1);-webkit-animation-timing-function:cubic-bezier(.755,.05,.855,.06);animation-timing-function:cubic-bezier(.755,.05,.855,.06)}70%{-webkit-transform:translate3d(0,-15px,0) scaleY(1.05);transform:translate3d(0,-15px,0) scaleY(1.05);-webkit-animation-timing-function:cubic-bezier(.755,.05,.855,.06);animation-timing-function:cubic-bezier(.755,.05,.855,.06)}80%{-webkit-transition-timing-function:cubic-bezier(.215,.61,.355,1);transition-timing-function:cubic-bezier(.215,.61,.355,1);-webkit-transform:translate3d(0,0,0) scaleY(.95);transform:translate3d(0,0,0) scaleY(.95)}90%{-webkit-transform:translate3d(0,-4px,0) scaleY(1.02);transform:translate3d(0,-4px,0) scaleY(1.02)}}@keyframes ha_bounce{0%,20%,53%,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}40%,43%{-webkit-transform:translate3d(0,-30px,0) scaleY(1.1);transform:translate3d(0,-30px,0) scaleY(1.1);-webkit-animation-timing-function:cubic-bezier(.755,.05,.855,.06);animation-timing-function:cubic-bezier(.755,.05,.855,.06)}70%{-webkit-transform:translate3d(0,-15px,0) scaleY(1.05);transform:translate3d(0,-15px,0) scaleY(1.05);-webkit-animation-timing-function:cubic-bezier(.755,.05,.855,.06);animation-timing-function:cubic-bezier(.755,.05,.855,.06)}80%{-webkit-transition-timing-function:cubic-bezier(.215,.61,.355,1);transition-timing-function:cubic-bezier(.215,.61,.355,1);-webkit-transform:translate3d(0,0,0) scaleY(.95);transform:translate3d(0,0,0) scaleY(.95)}90%{-webkit-transform:translate3d(0,-4px,0) scaleY(1.02);transform:translate3d(0,-4px,0) scaleY(1.02)}}@-webkit-keyframes ha_bounceIn{0%,20%,40%,60%,80%,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}20%{-webkit-transform:scale3d(1.1,1.1,1.1);transform:scale3d(1.1,1.1,1.1)}40%{-webkit-transform:scale3d(.9,.9,.9);transform:scale3d(.9,.9,.9)}60%{opacity:1;-webkit-transform:scale3d(1.03,1.03,1.03);transform:scale3d(1.03,1.03,1.03)}80%{-webkit-transform:scale3d(.97,.97,.97);transform:scale3d(.97,.97,.97)}to{opacity:1}}@keyframes ha_bounceIn{0%,20%,40%,60%,80%,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;-webkit-transform:scale3d(.3,.3,.3);transform:scale3d(.3,.3,.3)}20%{-webkit-transform:scale3d(1.1,1.1,1.1);transform:scale3d(1.1,1.1,1.1)}40%{-webkit-transform:scale3d(.9,.9,.9);transform:scale3d(.9,.9,.9)}60%{opacity:1;-webkit-transform:scale3d(1.03,1.03,1.03);transform:scale3d(1.03,1.03,1.03)}80%{-webkit-transform:scale3d(.97,.97,.97);transform:scale3d(.97,.97,.97)}to{opacity:1}}@-webkit-keyframes ha_flipInX{0%{opacity:0;-webkit-transform:perspective(400px) rotate3d(1,0,0,90deg);transform:perspective(400px) rotate3d(1,0,0,90deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}40%{-webkit-transform:perspective(400px) rotate3d(1,0,0,-20deg);transform:perspective(400px) rotate3d(1,0,0,-20deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}60%{opacity:1;-webkit-transform:perspective(400px) rotate3d(1,0,0,10deg);transform:perspective(400px) rotate3d(1,0,0,10deg)}80%{-webkit-transform:perspective(400px) rotate3d(1,0,0,-5deg);transform:perspective(400px) rotate3d(1,0,0,-5deg)}}@keyframes ha_flipInX{0%{opacity:0;-webkit-transform:perspective(400px) rotate3d(1,0,0,90deg);transform:perspective(400px) rotate3d(1,0,0,90deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}40%{-webkit-transform:perspective(400px) rotate3d(1,0,0,-20deg);transform:perspective(400px) rotate3d(1,0,0,-20deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}60%{opacity:1;-webkit-transform:perspective(400px) rotate3d(1,0,0,10deg);transform:perspective(400px) rotate3d(1,0,0,10deg)}80%{-webkit-transform:perspective(400px) rotate3d(1,0,0,-5deg);transform:perspective(400px) rotate3d(1,0,0,-5deg)}}@-webkit-keyframes ha_flipInY{0%{opacity:0;-webkit-transform:perspective(400px) rotate3d(0,1,0,90deg);transform:perspective(400px) rotate3d(0,1,0,90deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}40%{-webkit-transform:perspective(400px) rotate3d(0,1,0,-20deg);transform:perspective(400px) rotate3d(0,1,0,-20deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}60%{opacity:1;-webkit-transform:perspective(400px) rotate3d(0,1,0,10deg);transform:perspective(400px) rotate3d(0,1,0,10deg)}80%{-webkit-transform:perspective(400px) rotate3d(0,1,0,-5deg);transform:perspective(400px) rotate3d(0,1,0,-5deg)}}@keyframes ha_flipInY{0%{opacity:0;-webkit-transform:perspective(400px) rotate3d(0,1,0,90deg);transform:perspective(400px) rotate3d(0,1,0,90deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}40%{-webkit-transform:perspective(400px) rotate3d(0,1,0,-20deg);transform:perspective(400px) rotate3d(0,1,0,-20deg);-webkit-animation-timing-function:ease-in;animation-timing-function:ease-in}60%{opacity:1;-webkit-transform:perspective(400px) rotate3d(0,1,0,10deg);transform:perspective(400px) rotate3d(0,1,0,10deg)}80%{-webkit-transform:perspective(400px) rotate3d(0,1,0,-5deg);transform:perspective(400px) rotate3d(0,1,0,-5deg)}}@-webkit-keyframes ha_swing{20%{-webkit-transform:rotate3d(0,0,1,15deg);transform:rotate3d(0,0,1,15deg)}40%{-webkit-transform:rotate3d(0,0,1,-10deg);transform:rotate3d(0,0,1,-10deg)}60%{-webkit-transform:rotate3d(0,0,1,5deg);transform:rotate3d(0,0,1,5deg)}80%{-webkit-transform:rotate3d(0,0,1,-5deg);transform:rotate3d(0,0,1,-5deg)}}@keyframes ha_swing{20%{-webkit-transform:rotate3d(0,0,1,15deg);transform:rotate3d(0,0,1,15deg)}40%{-webkit-transform:rotate3d(0,0,1,-10deg);transform:rotate3d(0,0,1,-10deg)}60%{-webkit-transform:rotate3d(0,0,1,5deg);transform:rotate3d(0,0,1,5deg)}80%{-webkit-transform:rotate3d(0,0,1,-5deg);transform:rotate3d(0,0,1,-5deg)}}@-webkit-keyframes ha_slideInDown{0%{visibility:visible;-webkit-transform:translate3d(0,-100%,0);transform:translate3d(0,-100%,0)}}@keyframes ha_slideInDown{0%{visibility:visible;-webkit-transform:translate3d(0,-100%,0);transform:translate3d(0,-100%,0)}}@-webkit-keyframes ha_slideInUp{0%{visibility:visible;-webkit-transform:translate3d(0,100%,0);transform:translate3d(0,100%,0)}}@keyframes ha_slideInUp{0%{visibility:visible;-webkit-transform:translate3d(0,100%,0);transform:translate3d(0,100%,0)}}@-webkit-keyframes ha_slideInLeft{0%{visibility:visible;-webkit-transform:translate3d(-100%,0,0);transform:translate3d(-100%,0,0)}}@keyframes ha_slideInLeft{0%{visibility:visible;-webkit-transform:translate3d(-100%,0,0);transform:translate3d(-100%,0,0)}}@-webkit-keyframes ha_slideInRight{0%{visibility:visible;-webkit-transform:translate3d(100%,0,0);transform:translate3d(100%,0,0)}}@keyframes ha_slideInRight{0%{visibility:visible;-webkit-transform:translate3d(100%,0,0);transform:translate3d(100%,0,0)}}.ha_fadeIn{-webkit-animation-name:ha_fadeIn;animation-name:ha_fadeIn}.ha_zoomIn{-webkit-animation-name:ha_zoomIn;animation-name:ha_zoomIn}.ha_rollIn{-webkit-animation-name:ha_rollIn;animation-name:ha_rollIn}.ha_bounce{-webkit-transform-origin:center bottom;-ms-transform-origin:center bottom;transform-origin:center bottom;-webkit-animation-name:ha_bounce;animation-name:ha_bounce}.ha_bounceIn{-webkit-animation-name:ha_bounceIn;animation-name:ha_bounceIn;-webkit-animation-duration:.75s;-webkit-animation-duration:calc(var(--animate-duration)*.75);animation-duration:.75s;animation-duration:calc(var(--animate-duration)*.75)}.ha_flipInX,.ha_flipInY{-webkit-animation-name:ha_flipInX;animation-name:ha_flipInX;-webkit-backface-visibility:visible!important;backface-visibility:visible!important}.ha_flipInY{-webkit-animation-name:ha_flipInY;animation-name:ha_flipInY}.ha_swing{-webkit-transform-origin:top center;-ms-transform-origin:top center;transform-origin:top center;-webkit-animation-name:ha_swing;animation-name:ha_swing}.ha_slideInDown{-webkit-animation-name:ha_slideInDown;animation-name:ha_slideInDown}.ha_slideInUp{-webkit-animation-name:ha_slideInUp;animation-name:ha_slideInUp}.ha_slideInLeft{-webkit-animation-name:ha_slideInLeft;animation-name:ha_slideInLeft}.ha_slideInRight{-webkit-animation-name:ha_slideInRight;animation-name:ha_slideInRight}.ha-css-transform-yes{-webkit-transition-duration:var(--ha-tfx-transition-duration, .2s);transition-duration:var(--ha-tfx-transition-duration, .2s);-webkit-transition-property:-webkit-transform;transition-property:transform;transition-property:transform,-webkit-transform;-webkit-transform:translate(var(--ha-tfx-translate-x, 0),var(--ha-tfx-translate-y, 0)) scale(var(--ha-tfx-scale-x, 1),var(--ha-tfx-scale-y, 1)) skew(var(--ha-tfx-skew-x, 0),var(--ha-tfx-skew-y, 0)) rotateX(var(--ha-tfx-rotate-x, 0)) rotateY(var(--ha-tfx-rotate-y, 0)) rotateZ(var(--ha-tfx-rotate-z, 0));transform:translate(var(--ha-tfx-translate-x, 0),var(--ha-tfx-translate-y, 0)) scale(var(--ha-tfx-scale-x, 1),var(--ha-tfx-scale-y, 1)) skew(var(--ha-tfx-skew-x, 0),var(--ha-tfx-skew-y, 0)) rotateX(var(--ha-tfx-rotate-x, 0)) rotateY(var(--ha-tfx-rotate-y, 0)) rotateZ(var(--ha-tfx-rotate-z, 0))}.ha-css-transform-yes:hover{-webkit-transform:translate(var(--ha-tfx-translate-x-hover, var(--ha-tfx-translate-x, 0)),var(--ha-tfx-translate-y-hover, var(--ha-tfx-translate-y, 0))) scale(var(--ha-tfx-scale-x-hover, var(--ha-tfx-scale-x, 1)),var(--ha-tfx-scale-y-hover, var(--ha-tfx-scale-y, 1))) skew(var(--ha-tfx-skew-x-hover, var(--ha-tfx-skew-x, 0)),var(--ha-tfx-skew-y-hover, var(--ha-tfx-skew-y, 0))) rotateX(var(--ha-tfx-rotate-x-hover, var(--ha-tfx-rotate-x, 0))) rotateY(var(--ha-tfx-rotate-y-hover, var(--ha-tfx-rotate-y, 0))) rotateZ(var(--ha-tfx-rotate-z-hover, var(--ha-tfx-rotate-z, 0)));transform:translate(var(--ha-tfx-translate-x-hover, var(--ha-tfx-translate-x, 0)),var(--ha-tfx-translate-y-hover, var(--ha-tfx-translate-y, 0))) scale(var(--ha-tfx-scale-x-hover, var(--ha-tfx-scale-x, 1)),var(--ha-tfx-scale-y-hover, var(--ha-tfx-scale-y, 1))) skew(var(--ha-tfx-skew-x-hover, var(--ha-tfx-skew-x, 0)),var(--ha-tfx-skew-y-hover, var(--ha-tfx-skew-y, 0))) rotateX(var(--ha-tfx-rotate-x-hover, var(--ha-tfx-rotate-x, 0))) rotateY(var(--ha-tfx-rotate-y-hover, var(--ha-tfx-rotate-y, 0))) rotateZ(var(--ha-tfx-rotate-z-hover, var(--ha-tfx-rotate-z, 0)))}.happy-addon>.elementor-widget-container{word-wrap:break-word;overflow-wrap:break-word}.happy-addon>.elementor-widget-container,.happy-addon>.elementor-widget-container *{-webkit-box-sizing:border-box;box-sizing:border-box}.happy-addon p:empty{display:none}.happy-addon .elementor-inline-editing{min-height:auto!important}.happy-addon-pro img{max-width:100%;height:auto;-o-object-fit:cover;object-fit:cover}.ha-screen-reader-text{position:absolute;overflow:hidden;clip:rect(1px,1px,1px,1px);margin:-1px;padding:0;width:1px;height:1px;border:0;word-wrap:normal!important;-webkit-clip-path:inset(50%);clip-path:inset(50%)}.ha-has-bg-overlay>.elementor-widget-container{position:relative;z-index:1}.ha-has-bg-overlay>.elementor-widget-container:before{position:absolute;top:0;left:0;z-index:-1;width:100%;height:100%;content:""}.ha-popup--is-enabled .ha-js-popup,.ha-popup--is-enabled .ha-js-popup img{cursor:-webkit-zoom-in!important;cursor:zoom-in!important}.mfp-wrap .mfp-arrow,.mfp-wrap .mfp-close{background-color:transparent}.mfp-wrap .mfp-arrow:focus,.mfp-wrap .mfp-close:focus{outline-width:thin}.ha-advanced-tooltip-enable{position:relative;cursor:pointer;--ha-tooltip-arrow-color:black;--ha-tooltip-arrow-distance:0}.ha-advanced-tooltip-enable .ha-advanced-tooltip-content{position:absolute;z-index:999;display:none;padding:5px 0;width:120px;height:auto;border-radius:6px;background-color:#000;color:#fff;text-align:center;opacity:0}.ha-advanced-tooltip-enable .ha-advanced-tooltip-content::after{position:absolute;border-width:5px;border-style:solid;content:""}.ha-advanced-tooltip-enable .ha-advanced-tooltip-content.no-arrow::after{visibility:hidden}.ha-advanced-tooltip-enable .ha-advanced-tooltip-content.show{display:inline-block;opacity:1}.ha-advanced-tooltip-enable.ha-advanced-tooltip-top .ha-advanced-tooltip-content,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-top .ha-advanced-tooltip-content{top:unset;right:0;bottom:calc(101% + var(--ha-tooltip-arrow-distance));left:0;margin:0 auto}.ha-advanced-tooltip-enable.ha-advanced-tooltip-top .ha-advanced-tooltip-content::after,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-top .ha-advanced-tooltip-content::after{top:100%;right:unset;bottom:unset;left:50%;border-color:var(--ha-tooltip-arrow-color) transparent transparent transparent;-webkit-transform:translateX(-50%);-ms-transform:translateX(-50%);transform:translateX(-50%)}.ha-advanced-tooltip-enable.ha-advanced-tooltip-bottom .ha-advanced-tooltip-content,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-bottom .ha-advanced-tooltip-content{top:calc(101% + var(--ha-tooltip-arrow-distance));right:0;bottom:unset;left:0;margin:0 auto}.ha-advanced-tooltip-enable.ha-advanced-tooltip-bottom .ha-advanced-tooltip-content::after,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-bottom .ha-advanced-tooltip-content::after{top:unset;right:unset;bottom:100%;left:50%;border-color:transparent transparent var(--ha-tooltip-arrow-color) transparent;-webkit-transform:translateX(-50%);-ms-transform:translateX(-50%);transform:translateX(-50%)}.ha-advanced-tooltip-enable.ha-advanced-tooltip-left .ha-advanced-tooltip-content,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-left .ha-advanced-tooltip-content{top:50%;right:calc(101% + var(--ha-tooltip-arrow-distance));bottom:unset;left:unset;-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}.ha-advanced-tooltip-enable.ha-advanced-tooltip-left .ha-advanced-tooltip-content::after,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-left .ha-advanced-tooltip-content::after{top:50%;right:unset;bottom:unset;left:100%;border-color:transparent transparent transparent var(--ha-tooltip-arrow-color);-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}.ha-advanced-tooltip-enable.ha-advanced-tooltip-right .ha-advanced-tooltip-content,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-right .ha-advanced-tooltip-content{top:50%;right:unset;bottom:unset;left:calc(101% + var(--ha-tooltip-arrow-distance));-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}.ha-advanced-tooltip-enable.ha-advanced-tooltip-right .ha-advanced-tooltip-content::after,body[data-elementor-device-mode=tablet] .ha-advanced-tooltip-enable.ha-advanced-tooltip-tablet-right .ha-advanced-tooltip-content::after{top:50%;right:100%;bottom:unset;left:unset;border-color:transparent var(--ha-tooltip-arrow-color) transparent transparent;-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-top .ha-advanced-tooltip-content{top:unset;right:0;bottom:calc(101% + var(--ha-tooltip-arrow-distance));left:0;margin:0 auto}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-top .ha-advanced-tooltip-content::after{top:100%;right:unset;bottom:unset;left:50%;border-color:var(--ha-tooltip-arrow-color) transparent transparent transparent;-webkit-transform:translateX(-50%);-ms-transform:translateX(-50%);transform:translateX(-50%)}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-bottom .ha-advanced-tooltip-content{top:calc(101% + var(--ha-tooltip-arrow-distance));right:0;bottom:unset;left:0;margin:0 auto}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-bottom .ha-advanced-tooltip-content::after{top:unset;right:unset;bottom:100%;left:50%;border-color:transparent transparent var(--ha-tooltip-arrow-color) transparent;-webkit-transform:translateX(-50%);-ms-transform:translateX(-50%);transform:translateX(-50%)}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-left .ha-advanced-tooltip-content{top:50%;right:calc(101% + var(--ha-tooltip-arrow-distance));bottom:unset;left:unset;-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-left .ha-advanced-tooltip-content::after{top:50%;right:unset;bottom:unset;left:100%;border-color:transparent transparent transparent var(--ha-tooltip-arrow-color);-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-right .ha-advanced-tooltip-content{top:50%;right:unset;bottom:unset;left:calc(101% + var(--ha-tooltip-arrow-distance));-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}body[data-elementor-device-mode=mobile] .ha-advanced-tooltip-enable.ha-advanced-tooltip-mobile-right .ha-advanced-tooltip-content::after{top:50%;right:100%;bottom:unset;left:unset;border-color:transparent var(--ha-tooltip-arrow-color) transparent transparent;-webkit-transform:translateY(-50%);-ms-transform:translateY(-50%);transform:translateY(-50%)}body.elementor-editor-active .happy-addon.ha-gravityforms .gform_wrapper{display:block!important}.ha-scroll-to-top-wrap.ha-scroll-to-top-hide{display:none}.ha-scroll-to-top-wrap.edit-mode,.ha-scroll-to-top-wrap.single-page-off{display:none!important}.ha-scroll-to-top-button{position:fixed;right:15px;bottom:15px;z-index:9999;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-ms-flex-align:center;-webkit-box-pack:center;-ms-flex-pack:center;-webkit-justify-content:center;justify-content:center;width:50px;height:50px;border-radius:50px;background-color:#5636d1;color:#fff;text-align:center;opacity:1;cursor:pointer;-webkit-transition:all .3s;transition:all .3s}.ha-scroll-to-top-button i{color:#fff;font-size:16px}.ha-scroll-to-top-button:hover{background-color:#e2498a}
+</style>
+<link rel='stylesheet' id='swiper-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/swiper/css/swiper.min.css?ver=5.3.6' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-1433-css' href='https://gymnaziumfuturum.cz/wp-content/uploads/elementor/css/post-1433.css?ver=1728915448' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-pro-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/css/frontend-lite.min.css?ver=3.16.0' type='text/css' media='all' />
+<link rel='stylesheet' id='sbistyles-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.4' type='text/css' media='all' />
+<link rel='stylesheet' id='uael-frontend-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.29' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-5-all-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=3.16.0' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-4-shim-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=3.16.0' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-global-css' href='https://gymnaziumfuturum.cz/wp-content/uploads/elementor/css/global.css?ver=1728915450' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-6791-css' href='https://gymnaziumfuturum.cz/wp-content/uploads/elementor/css/post-6791.css?ver=1761763022' type='text/css' media='all' />
+<link rel='stylesheet' id='happy-icons-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/happy-elementor-addons/assets/fonts/style.min.css?ver=3.8.7' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0' type='text/css' media='all' />
+<link rel='stylesheet' id='kalendar-plugin-css-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/kalendar/assets/css/styles.css?ver=2.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='kalendar-plugin-bootstrap-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/kalendar/assets/css/bootstrap.css?ver=2.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='kalendar-plugin-owl-css' href='https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/kalendar/assets/css/owl.carousel.min.css?ver=2.6.1' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-48-css' href='https://gymnaziumfuturum.cz/wp-content/uploads/elementor/css/post-48.css?ver=1762787834' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-post-2138-css' href='https://gymnaziumfuturum.cz/wp-content/uploads/elementor/css/post-2138.css?ver=1728915454' type='text/css' media='all' />
+<link rel='stylesheet' id='cf7cf-style-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/cf7-conditional-fields/style.css?ver=2.3.10' type='text/css' media='all' />
+<link rel='stylesheet' id='eael-general-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=5.9.9' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-shared-0-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-brands-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3' type='text/css' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-solid-css' href='https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3' type='text/css' media='all' />
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.16.0" id="font-awesome-4-shim-js"></script>
+<link rel="https://api.w.org/" href="https://gymnaziumfuturum.cz/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://gymnaziumfuturum.cz/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.4.7" />
+<meta name="generator" content="Elementor 3.16.0; features: e_dom_optimization, e_optimized_assets_loading, e_optimized_css_loading, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto">
+<link rel="icon" href="https://gymnaziumfuturum.cz/wp-content/uploads/2019/10/icon-1.png" sizes="32x32" />
+<link rel="icon" href="https://gymnaziumfuturum.cz/wp-content/uploads/2019/10/icon-1.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://gymnaziumfuturum.cz/wp-content/uploads/2019/10/icon-1.png" />
+<meta name="msapplication-TileImage" content="https://gymnaziumfuturum.cz/wp-content/uploads/2019/10/icon-1.png" />
+		<style id="wp-custom-css">
+			body{
+	background-image: linear-gradient(180deg, #ffffff 0%, #fcf4f4 100%)!important;
+    overflow-x: hidden;
+}
+.elementor-18 .elementor-element.elementor-element-ad115a5 .elementor-accordion .elementor-accordion-item {
+    border-width: 0px;
+    border-color: #f1e7e8;
+    border-top: 2px solid #f1e7e8;
+ 
+}
+
+.elementor-inner {
+    overflow-x: hidden;
+
+}
+
+.eael-advance-tabs .eael-tabs-nav > ul li {
+    width: 300px;
+	    transition: all 400ms;
+}
+ .eael-advance-tabs .eael-tabs-nav > ul li:hover{
+    width: 300px;
+
+ box-shadow: 0 15px 30px -5px rgba(9,30,66,.2);
+}
+
+.slideto span.elementor-button-text {
+    text-align: left;
+}
+
+.slideto .elementor-align-icon-right {
+    float: right;
+    margin: 0;
+    margin-left: 0 !important;
+}
+
+.slideto .elementor-button-link {
+	width:100%;
+    text-align: left;
+}
+
+.elementor-widget-theme-site-logo img {
+    width: auto !important;
+}
+
+
+
+#nase-obory .elementor-column-gap-default {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+
+.pum-theme-5099 .pum-container, .pum-theme-lightbox .pum-container {
+    padding: 18px;
+    border-radius: 0px;
+    border: 0px solid #000000;
+    box-shadow: 0px 0px 30px 0px rgba( 2, 2, 2, 1.00 );
+    background-color: rgba( 255, 255, 255, 1.00 );
+}
+.popmake-title{
+	color: #47141D !important;
+    font-family: "Arial", Sans-serif !important;
+    font-size: 30px !important;
+    font-weight: 600 !important;
+    line-height: 63px !important;
+}
+
+
+
+
+
+
+.pum-container .pum-content+.pum-close {
+    text-decoration: none;
+    text-align: center;
+    line-height: 6;
+    position: absolute;
+    cursor: pointer;
+    font-size: 33px;
+    min-width: 1em;
+    top: -80px;
+    right: 0px;
+    z-index: 2;
+    background-color: transparent;
+}
+.pum-container {
+  	background: #722f37;
+    
+}
+.pum-overlay {
+    background: #722f37;
+    background: rgba(114, 47, 55, 0.67);
+}
+.pum-container {
+    color: white !important;
+}
+.popmake-title {
+    color: white !important;
+    text-align: center;
+}
+
+span.dod-description {
+    font-size: 11px !important;
+}
+table.table-dod td {
+    background: transparent !important;
+}
+
+table.table-dod td, table.table-dod th {
+    padding: 15px;
+    line-height: 1.5;
+    vertical-align: top;
+    border: 0px solid hsla(0,0%,50.2%,.5019607843137255);
+}
+
+
+span.detail-uchazece-hodnota {
+    padding: 8px;
+    background: #47141D;
+    font-size: 16px !important;
+    font-weight: bold;
+    border-radius: 5px;
+    color: white;
+}
+
+#cta-dark-red-border{
+	border: 1px solid #AB2844;
+}
+
+
+div#pum_popup_title_5605 {
+    display: none;
+}
+.pum-container .pum-content+.pum-close{
+	display: none;
+}
+@media only screen and (min-width: 1024px){
+.pum-container.pum-responsive.pum-responsive-medium {
+    margin-left: -28%;
+    width: 56%;
+}
+}.pum-theme-5099 .pum-container, .pum-theme-lightbox .pum-container {
+    padding: 0px;
+    border-radius: 0px;
+    border: 0px solid #000000;
+    box-shadow: 0px 0px 30px 0px rgba( 2, 2, 2, 1.00 );
+    background-color: rgba( 255, 255, 255, 1.00 );
+}
+
+a.dialog-close-button.dialog-lightbox-close-button {
+    color: white;
+}
+
+
+.box-rozcestnik:hover a{
+	text-decoration: none !important;
+}
+#boxy-rozcestnik .elementor-cta{
+	width: 100%;
+}
+@media (min-width: 1024px){
+	#boxy-rozcestnik .elementor-cta{
+		width: 290px !important
+	}
+}
+
+/*Logo*/
+.elementor-element-a833a12 img {
+    width: 173px !important;
+}
+
+.elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li:nth-child(2) {
+    border-color: #f4cf57;
+    color: #f4cf57;
+}
+.elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li.active:nth-child(2), .elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li:hover:nth-child(2) {
+    border-color: #f4cf57;;
+    color: #FFF;
+    background: #f4cf57;;
+}
+
+
+.elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li:nth-child(4) {
+    border-color: #4f9aae !important;
+    color: #4f9aae !important;
+}
+
+.elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li.active:nth-child(4), .elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li:hover:nth-child(4) {
+    border-color: #4f9aae !important;
+    color: #FFF !important;
+    background: #4f9aae !important;
+}
+
+.elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li:nth-child(3) {
+    border-color: #7d7d7d !important;
+    color: #7d7d7d !important;
+}
+
+.elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li.active:nth-child(3), .elementor-18 .elementor-element.elementor-element-4c95911 .eael-advance-tabs .eael-tabs-nav > ul li:hover:nth-child(3) {
+    border-color: #7d7d7d !important;
+    color: #FFF !important;
+    background: #7d7d7d !important;
+}
+
+body:not(.elementor-editor-active) .elementor-widget-menu-anchor {
+  position: relative;
+  z-index: -1;
+}
+
+body:not(.elementor-editor-active) .elementor-menu-anchor:before {
+  content: "";
+  display: block;
+  height: 80px; /* fixed header height*/
+  margin: -80px 0 0; /* negative fixed header height */
+  visibility: hidden;
+  pointer-events: none;
+}		</style>
+		</head>
+<body class="error404 wp-custom-logo elementor-default elementor-kit-1433 elementor-page-2138">
+
+
+<a class="skip-link screen-reader-text" href="#content">
+	Přejít k obsahu</a>
+
+		<div data-elementor-type="header" data-elementor-id="6791" class="elementor elementor-6791 elementor-location-header" data-elementor-post-type="elementor_library">
+								<section class="elementor-section elementor-top-section elementor-element elementor-element-237cd14 elementor-section-full_width elementor-reverse-tablet elementor-reverse-mobile elementor-section-height-default elementor-section-height-default" data-id="237cd14" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;sticky&quot;:&quot;top&quot;,&quot;_ha_eqh_enable&quot;:false,&quot;sticky_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;sticky_offset&quot;:0,&quot;sticky_effects_offset&quot;:0}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-fca1083" data-id="fca1083" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<section class="elementor-section elementor-inner-section elementor-element elementor-element-0989f5a elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="0989f5a" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-4204fb6" data-id="4204fb6" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-59834e2 elementor-icon-list--layout-inline elementor-align-right elementor-widget__width-auto elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="59834e2" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+			<link rel="stylesheet" href="https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css">		<ul class="elementor-icon-list-items elementor-inline-items">
+							<li class="elementor-icon-list-item elementor-inline-item">
+											<a href="https://ssfuturum-spalena.bakalari.cz/Login" target="_blank">
+
+											<span class="elementor-icon-list-text">BAKALÁŘI</span>
+											</a>
+									</li>
+						</ul>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-e6e32ff e-grid-align-right elementor-widget__width-auto elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="e6e32ff" data-element_type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.16.0 - 12-09-2023 */
+.elementor-widget-social-icons.elementor-grid-0 .elementor-widget-container,.elementor-widget-social-icons.elementor-grid-mobile-0 .elementor-widget-container,.elementor-widget-social-icons.elementor-grid-tablet-0 .elementor-widget-container{line-height:1;font-size:0}.elementor-widget-social-icons:not(.elementor-grid-0):not(.elementor-grid-tablet-0):not(.elementor-grid-mobile-0) .elementor-grid{display:inline-grid}.elementor-widget-social-icons .elementor-grid{grid-column-gap:var(--grid-column-gap,5px);grid-row-gap:var(--grid-row-gap,5px);grid-template-columns:var(--grid-template-columns);justify-content:var(--justify-content,center);justify-items:var(--justify-content,center)}.elementor-icon.elementor-social-icon{font-size:var(--icon-size,25px);line-height:var(--icon-size,25px);width:calc(var(--icon-size, 25px) + (2 * var(--icon-padding, .5em)));height:calc(var(--icon-size, 25px) + (2 * var(--icon-padding, .5em)))}.elementor-social-icon{--e-social-icon-icon-color:#fff;display:inline-flex;background-color:#69727d;align-items:center;justify-content:center;text-align:center;cursor:pointer}.elementor-social-icon i{color:var(--e-social-icon-icon-color)}.elementor-social-icon svg{fill:var(--e-social-icon-icon-color)}.elementor-social-icon:last-child{margin:0}.elementor-social-icon:hover{opacity:.9;color:#fff}.elementor-social-icon-android{background-color:#a4c639}.elementor-social-icon-apple{background-color:#999}.elementor-social-icon-behance{background-color:#1769ff}.elementor-social-icon-bitbucket{background-color:#205081}.elementor-social-icon-codepen{background-color:#000}.elementor-social-icon-delicious{background-color:#39f}.elementor-social-icon-deviantart{background-color:#05cc47}.elementor-social-icon-digg{background-color:#005be2}.elementor-social-icon-dribbble{background-color:#ea4c89}.elementor-social-icon-elementor{background-color:#d30c5c}.elementor-social-icon-envelope{background-color:#ea4335}.elementor-social-icon-facebook,.elementor-social-icon-facebook-f{background-color:#3b5998}.elementor-social-icon-flickr{background-color:#0063dc}.elementor-social-icon-foursquare{background-color:#2d5be3}.elementor-social-icon-free-code-camp,.elementor-social-icon-freecodecamp{background-color:#006400}.elementor-social-icon-github{background-color:#333}.elementor-social-icon-gitlab{background-color:#e24329}.elementor-social-icon-globe{background-color:#69727d}.elementor-social-icon-google-plus,.elementor-social-icon-google-plus-g{background-color:#dd4b39}.elementor-social-icon-houzz{background-color:#7ac142}.elementor-social-icon-instagram{background-color:#262626}.elementor-social-icon-jsfiddle{background-color:#487aa2}.elementor-social-icon-link{background-color:#818a91}.elementor-social-icon-linkedin,.elementor-social-icon-linkedin-in{background-color:#0077b5}.elementor-social-icon-medium{background-color:#00ab6b}.elementor-social-icon-meetup{background-color:#ec1c40}.elementor-social-icon-mixcloud{background-color:#273a4b}.elementor-social-icon-odnoklassniki{background-color:#f4731c}.elementor-social-icon-pinterest{background-color:#bd081c}.elementor-social-icon-product-hunt{background-color:#da552f}.elementor-social-icon-reddit{background-color:#ff4500}.elementor-social-icon-rss{background-color:#f26522}.elementor-social-icon-shopping-cart{background-color:#4caf50}.elementor-social-icon-skype{background-color:#00aff0}.elementor-social-icon-slideshare{background-color:#0077b5}.elementor-social-icon-snapchat{background-color:#fffc00}.elementor-social-icon-soundcloud{background-color:#f80}.elementor-social-icon-spotify{background-color:#2ebd59}.elementor-social-icon-stack-overflow{background-color:#fe7a15}.elementor-social-icon-steam{background-color:#00adee}.elementor-social-icon-stumbleupon{background-color:#eb4924}.elementor-social-icon-telegram{background-color:#2ca5e0}.elementor-social-icon-thumb-tack{background-color:#1aa1d8}.elementor-social-icon-tripadvisor{background-color:#589442}.elementor-social-icon-tumblr{background-color:#35465c}.elementor-social-icon-twitch{background-color:#6441a5}.elementor-social-icon-twitter{background-color:#1da1f2}.elementor-social-icon-viber{background-color:#665cac}.elementor-social-icon-vimeo{background-color:#1ab7ea}.elementor-social-icon-vk{background-color:#45668e}.elementor-social-icon-weibo{background-color:#dd2430}.elementor-social-icon-weixin{background-color:#31a918}.elementor-social-icon-whatsapp{background-color:#25d366}.elementor-social-icon-wordpress{background-color:#21759b}.elementor-social-icon-xing{background-color:#026466}.elementor-social-icon-yelp{background-color:#af0606}.elementor-social-icon-youtube{background-color:#cd201f}.elementor-social-icon-500px{background-color:#0099e5}.elementor-shape-rounded .elementor-icon.elementor-social-icon{border-radius:10%}.elementor-shape-circle .elementor-icon.elementor-social-icon{border-radius:50%}</style>		<div class="elementor-social-icons-wrapper elementor-grid">
+							<span class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-82bac52" href="https://www.instagram.com/spgs_futurum/" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<i class="fab fa-instagram"></i>					</a>
+				</span>
+							<span class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-repeater-item-5e937cc" href="https://web.facebook.com/SpgsFuturumPraha" target="_blank">
+						<span class="elementor-screen-only">Facebook-f</span>
+						<i class="fab fa-facebook-f"></i>					</a>
+				</span>
+							<span class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-0abb629" href="https://www.youtube.com/channel/UCI6a6RcKDeakE8P-6dNzA4g/videos" target="_blank">
+						<span class="elementor-screen-only">Youtube</span>
+						<i class="fab fa-youtube"></i>					</a>
+				</span>
+					</div>
+				</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+					</div>
+		</div>
+							</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-2d6532b elementor-section-full_width elementor-reverse-tablet elementor-reverse-mobile elementor-section-height-default elementor-section-height-default" data-id="2d6532b" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;sticky&quot;:&quot;top&quot;,&quot;_ha_eqh_enable&quot;:false,&quot;sticky_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;sticky_offset&quot;:0,&quot;sticky_effects_offset&quot;:0}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-774b610" data-id="774b610" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<section class="elementor-section elementor-inner-section elementor-element elementor-element-3f8632c elementor-hidden-phone hlavicka-menu elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="3f8632c" data-element_type="section" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-9c22517" data-id="9c22517" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-fa66263 elementor-widget-mobile__width-initial elementor-widget elementor-widget-theme-site-logo elementor-widget-image" data-id="fa66263" data-element_type="widget" data-widget_type="theme-site-logo.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.16.0 - 12-09-2023 */
+.elementor-widget-image{text-align:center}.elementor-widget-image a{display:inline-block}.elementor-widget-image a img[src$=".svg"]{width:48px}.elementor-widget-image img{vertical-align:middle;display:inline-block}</style>						<figure class="wp-caption">
+					<a href="https://gymnaziumfuturum.cz">
+			<img width="186" height="52" src="https://gymnaziumfuturum.cz/wp-content/uploads/2020/02/Gymnazium_Futurum_Logo_Modre-Modre.svg" class="attachment-full size-full wp-image-8502" alt="" />				</a>
+						<figcaption class="widget-image-caption wp-caption-text"></figcaption>
+						</figure>
+							</div>
+				</div>
+				<div class="elementor-element elementor-element-0d732ce elementor-nav-menu__align-right elementor-nav-menu--stretch elementor-widget-mobile__width-auto elementor-widget-tablet__width-auto elementor-widget__width-auto elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="0d732ce" data-element_type="widget" data-settings="{&quot;full_width&quot;:&quot;stretch&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;i class=\&quot;fas fa-chevron-down\&quot;&gt;&lt;\/i&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;layout&quot;:&quot;horizontal&quot;,&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
+				<div class="elementor-widget-container">
+			<link rel="stylesheet" href="https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css">			<nav class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-grow">
+				<ul id="menu-1-0d732ce" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-11274"><a href="https://gymnaziumfuturum.cz/" class="elementor-item">Úvod</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11264"><a href="https://gymnaziumfuturum.cz/pro-uchazece/" class="elementor-item">Pro uchazeče</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11270"><a href="https://gymnaziumfuturum.cz/pro-studenty-a-rodice/" class="elementor-item">Pro studenty</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11265"><a href="https://gymnaziumfuturum.cz/zahranici/" class="elementor-item">Zahraničí</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11271"><a href="https://gymnaziumfuturum.cz/projekty/" class="elementor-item">Projekty</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11823"><a href="https://gymnaziumfuturum.cz/studentske-aktivity/" class="elementor-item">Studentské aktivity</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11273"><a href="https://gymnaziumfuturum.cz/o-skole/" class="elementor-item">O škole</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11266"><a href="https://gymnaziumfuturum.cz/kontakty/" class="elementor-item">Kontakty</a></li>
+</ul>			</nav>
+					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false">
+			<i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open eicon-menu-bar"></i><i aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close eicon-close"></i>			<span class="elementor-screen-only">Menu</span>
+		</div>
+					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
+				<ul id="menu-2-0d732ce" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-11274"><a href="https://gymnaziumfuturum.cz/" class="elementor-item" tabindex="-1">Úvod</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11264"><a href="https://gymnaziumfuturum.cz/pro-uchazece/" class="elementor-item" tabindex="-1">Pro uchazeče</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11270"><a href="https://gymnaziumfuturum.cz/pro-studenty-a-rodice/" class="elementor-item" tabindex="-1">Pro studenty</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11265"><a href="https://gymnaziumfuturum.cz/zahranici/" class="elementor-item" tabindex="-1">Zahraničí</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11271"><a href="https://gymnaziumfuturum.cz/projekty/" class="elementor-item" tabindex="-1">Projekty</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11823"><a href="https://gymnaziumfuturum.cz/studentske-aktivity/" class="elementor-item" tabindex="-1">Studentské aktivity</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11273"><a href="https://gymnaziumfuturum.cz/o-skole/" class="elementor-item" tabindex="-1">O škole</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11266"><a href="https://gymnaziumfuturum.cz/kontakty/" class="elementor-item" tabindex="-1">Kontakty</a></li>
+</ul>			</nav>
+				</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+					</div>
+		</div>
+							</div>
+		</section>
+						</div>
+				<div data-elementor-type="error-404" data-elementor-id="2138" class="elementor elementor-2138 elementor-location-single" data-elementor-post-type="elementor_library">
+								<section class="elementor-section elementor-top-section elementor-element elementor-element-9279251 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="9279251" data-element_type="section" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-846e430" data-id="846e430" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-f94da88 elementor-widget elementor-widget-spacer" data-id="f94da88" data-element_type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.16.0 - 12-09-2023 */
+.elementor-column .elementor-spacer-inner{height:var(--spacer-size)}.e-con{--container-widget-width:100%}.e-con-inner>.elementor-widget-spacer,.e-con>.elementor-widget-spacer{width:var(--container-widget-width,var(--spacer-size));--align-self:var(--container-widget-align-self,initial);--flex-shrink:0}.e-con-inner>.elementor-widget-spacer>.elementor-widget-container,.e-con>.elementor-widget-spacer>.elementor-widget-container{height:100%;width:100%}.e-con-inner>.elementor-widget-spacer>.elementor-widget-container>.elementor-spacer,.e-con>.elementor-widget-spacer>.elementor-widget-container>.elementor-spacer{height:100%}.e-con-inner>.elementor-widget-spacer>.elementor-widget-container>.elementor-spacer>.elementor-spacer-inner,.e-con>.elementor-widget-spacer>.elementor-widget-container>.elementor-spacer>.elementor-spacer-inner{height:var(--container-widget-height,var(--spacer-size))}.e-con-inner>.elementor-widget-spacer.elementor-widget-empty,.e-con>.elementor-widget-spacer.elementor-widget-empty{position:relative;min-height:22px;min-width:22px}.e-con-inner>.elementor-widget-spacer.elementor-widget-empty .elementor-widget-empty-icon,.e-con>.elementor-widget-spacer.elementor-widget-empty .elementor-widget-empty-icon{position:absolute;top:0;bottom:0;left:0;right:0;margin:auto;padding:0;width:22px;height:22px}</style>		<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-4717708 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="4717708" data-element_type="section" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-33f3383" data-id="33f3383" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-97ed278 elementor-widget elementor-widget-heading" data-id="97ed278" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.16.0 - 12-09-2023 */
+.elementor-heading-title{padding:0;margin:0;line-height:1}.elementor-widget-heading .elementor-heading-title[class*=elementor-size-]>a{color:inherit;font-size:inherit;line-height:inherit}.elementor-widget-heading .elementor-heading-title.elementor-size-small{font-size:15px}.elementor-widget-heading .elementor-heading-title.elementor-size-medium{font-size:19px}.elementor-widget-heading .elementor-heading-title.elementor-size-large{font-size:29px}.elementor-widget-heading .elementor-heading-title.elementor-size-xl{font-size:39px}.elementor-widget-heading .elementor-heading-title.elementor-size-xxl{font-size:59px}</style><h2 class="elementor-heading-title elementor-size-default">Omlouváme se, ale stránka nebyla nalezena.</h2>		</div>
+				</div>
+				<div class="elementor-element elementor-element-8b82a5f elementor-widget elementor-widget-text-editor" data-id="8b82a5f" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+			<style>/*! elementor - v3.16.0 - 12-09-2023 */
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:#69727d;color:#fff}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap{color:#69727d;border:3px solid;background-color:transparent}.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap{margin-top:8px}.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap-letter{width:1em;height:1em}.elementor-widget-text-editor .elementor-drop-cap{float:left;text-align:center;line-height:1;font-size:50px}.elementor-widget-text-editor .elementor-drop-cap-letter{display:inline-block}</style>				<p>Patrně jste chtěli zobrazit stránku, která se na webu už bohužel nenachází. Vraťte se na <a href="https://gymnaziumfuturum.cz/">úvodní stránku</a>.</p>						</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-dbc9d8a elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="dbc9d8a" data-element_type="section" data-settings="{&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-899fc50" data-id="899fc50" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-3d5d036 elementor-widget elementor-widget-spacer" data-id="3d5d036" data-element_type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+				</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+						</div>
+		<!--WPFC_FOOTER_START-->		<div data-elementor-type="footer" data-elementor-id="48" class="elementor elementor-48 elementor-location-footer" data-elementor-post-type="elementor_library">
+								<section class="elementor-section elementor-top-section elementor-element elementor-element-2d188a30 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2d188a30" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1522daa0" data-id="1522daa0" data-element_type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<section class="elementor-section elementor-inner-section elementor-element elementor-element-725987e elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="725987e" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;_ha_eqh_enable&quot;:false}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-72350f1" data-id="72350f1" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-1a1ca61c elementor-widget elementor-widget-image" data-id="1a1ca61c" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+																<a href="https://gymnaziumfuturum.cz/">
+							<img width="186" height="52" src="https://gymnaziumfuturum.cz/wp-content/uploads/2019/10/Gymnazium_Futurum_Logo_Modre-Bile.svg" class="attachment-full size-full wp-image-8505" alt="" loading="lazy" />								</a>
+															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-688d52bd" data-id="688d52bd" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-3114f84 elementor-widget elementor-widget-heading" data-id="3114f84" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<p class="elementor-heading-title elementor-size-default">ADRESA</p>		</div>
+				</div>
+				<div class="elementor-element elementor-element-e07172f elementor-align-left elementor-tablet-align-left elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="e07172f" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Spálená 75/16</span>
+									</li>
+								<li class="elementor-icon-list-item">
+										<span class="elementor-icon-list-text">Praha 1, 110 00</span>
+									</li>
+						</ul>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-30500da" data-id="30500da" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-693e1232 elementor-widget elementor-widget-heading" data-id="693e1232" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<p class="elementor-heading-title elementor-size-default">dokumenty & informace</p>		</div>
+				</div>
+				<div class="elementor-element elementor-element-49ad20f8 elementor-align-left elementor-tablet-align-left elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="49ad20f8" data-element_type="widget" data-widget_type="icon-list.default">
+				<div class="elementor-widget-container">
+					<ul class="elementor-icon-list-items">
+							<li class="elementor-icon-list-item">
+											<a href="https://gymnaziumfuturum.cz/zasady-zpracovani-osobnich-udaju/">
+
+											<span class="elementor-icon-list-text">Zpracování osobních údajů</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="#" id="nastaveni-cookies">
+
+											<span class="elementor-icon-list-text">Nastavení cookies</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://gymnaziumfuturum.cz/wp-content/uploads/2025/01/Prohlaseni-o-pristupnosti.pdf" target="_blank">
+
+											<span class="elementor-icon-list-text">Prohlášení o přístupnosti</span>
+											</a>
+									</li>
+								<li class="elementor-icon-list-item">
+											<a href="https://gymnaziumfuturum.cz/pro-studenty-a-rodice/">
+
+											<span class="elementor-icon-list-text">Dokumenty školy</span>
+											</a>
+									</li>
+						</ul>
+				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-22e496f9" data-id="22e496f9" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+								<div class="elementor-element elementor-element-38d35381 elementor-widget elementor-widget-heading" data-id="38d35381" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<p class="elementor-heading-title elementor-size-default"><a href="mailto:info@gymnaziumfuturum.cz" style="color:#fff;">info@gymnaziumfuturum.cz</a></p>		</div>
+				</div>
+				<div class="elementor-element elementor-element-14eea78 elementor-widget elementor-widget-heading" data-id="14eea78" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<p class="elementor-heading-title elementor-size-default"><a href="tel:+420 770 199 919" style="color:#fff;">+420 770 199 919</a> </p>		</div>
+				</div>
+					</div>
+		</div>
+							</div>
+		</section>
+					</div>
+		</div>
+							</div>
+		</section>
+						</div>
+		
+            <style type="text/css">
+                #dynamic-cookies-bar {
+    z-index: 10000000;
+    position: relative;
+}                    #dynamic-cookies-bar-overlay
+                    {
+                        background: #000000;
+                        opacity: 0.5;
+                    }
+
+                    #dynamic-cookies-bar .dcb-title,
+                    #dynamic-cookies-bar .dcb-content,
+                    #dynamic-cookies-bar table,
+                    #dynamic-cookies-bar-config .dcb-tabs-menu,
+                    #dynamic-cookies-bar-config .dcb-tabs-menu li a
+                    {
+                        color: #24262B;
+                    }
+
+                    #dynamic-cookies-bar .dcb-content a,
+                    #dynamic-cookies-bar .dcb-link,
+                    #dynamic-cookies-bar .dcb-switch.on .on-text,
+                    #dynamic-cookies-bar-config .dcb-tabs-menu li a:hover,
+                    #dynamic-cookies-bar-config .dcb-tabs-menu li a.dcb-tabs-menu-link-active,
+                    #dynamic-cookies-bar-config .dcb-tab > .dcb-title
+                    {
+                        color: #00487f;
+                    }
+
+                    #dynamic-cookies-bar .dcb-button,
+                    #dynamic-cookies-bar .dcb-switch.on .indicator,
+                    #dynamic-cookies-bar-config .dcb-tabs-menu li a:before
+                    {
+                        background-color: #00487f;
+                    }
+
+                    #dynamic-cookies-bar .dcb-button-bordered
+                    {
+                        border-color: #00487f;
+                        color: #00487f;
+                    }
+                                </style>
+                <div id="dynamic-cookies-bar" style="display:none;" data-design-mode="minimalist">
+
+                <div id="dynamic-cookies-bar-intro" data-display-mode="bubble" data-display-position="left" data-design-mode="minimalist">
+            <div class="dcb-texts">
+                <div class="dcb-title">
+                    Vaše nastavení souborů cookies                </div><!-- /.dcb-title -->
+                <div class="dcb-content">
+                    <p>Na této webové stránce používáme soubory cookies a podobné technologie (společně též „cookies“). Podrobné informace o používání souborů cookies jsou uvedeny v <a href="https://gymnaziumfuturum.cz/zasady-zpracovani-osobnich-udaju/" target="_blank">Zásadách ochrany osobních údajů</a>.</p><a href='#' class='dcb-show-more-link' id='dcb-more-info-link'>Více informací</a><div id='dcb-show-more'><p>V případě, že chcete naši webovou stránku užívat pouze s nezbytnými technickými cookies, klikněte níže na tlačítko „<strong>Pouze nezbytné cookies</strong>“.Pokud souhlasíte s použitím všech cookies (technických, analytických i reklamních), klikněte níže na tlačítko „<strong>Souhlasím se vším</strong>“. Jestliže chcete přijmout, respektive odmítnout, pouze některé cookies dle kategorií, klikněte níže na tlačítko „<strong>Podrobné nastavení</strong>“. Provedené nastavení cookies můžete kdykoliv změnit.</p></div>                </div><!-- /.dcb-content -->
+            </div><!-- /.dcb-texts -->
+            <div class="dcb-buttons">
+                <span class="dcb-buttons-agree-first">
+                    <a href="#" id="dcb-action-agree-all1" class="dcb-button">Souhlasím se vším</a>
+                    <a href="#" id="dcb-action-only-neccessary1" class="dcb-button">Pouze nezbytné cookies</a>                    <a href="#" id="dcb-action-settings1" class="dcb-button-bordered">Podrobné nastavení</a>
+                                    </span><!-- /.dcb-buttons-agree-first -->
+                <span class="dcb-buttons-agree-last">
+                                        <a href="#" id="dcb-action-settings2" class="dcb-button-bordered">Podrobné nastavení</a>
+                    <a href="#" id="dcb-action-only-neccessary2" class="dcb-button">Pouze nezbytné cookies</a>                    <a href="#" id="dcb-action-agree-all2" class="dcb-button">Souhlasím se vším</a>
+                </span><!-- /.dcb-buttons-agree-last -->
+            </div><!-- /.dcb-buttons -->
+            <div class="dcb-author">
+                <a href="https://www.cookieslista.cz" target="_blank" rel="noreferrer noopener" class="dcb-link">Vytvořeno přes cookieslista.cz</a>
+            </div><!-- /.dcb-author -->
+        </div><!-- /#dynamic-cookies-bar-intro -->
+
+                <div id="dynamic-cookies-bar-config" data-display-mode="bubble" data-display-position="left" data-design-mode="minimalist">
+            <div class="dcb-config-in">
+                <div class="dcb-title">
+                    Vaše nastavení souborů cookies                </div>
+                <ul class="dcb-tabs-menu">
+                    <li><a href="#dcb-technical" class="dcb-tabs-menu-link dcb-tabs-menu-link-active" data-title="Technické cookies">Technické cookies</a></li><li><a href="#dcb-analytic" class="dcb-tabs-menu-link" data-title="Analytické cookies">Analytické cookies</a></li><li><a href="#dcb-marketing" class="dcb-tabs-menu-link" data-title="Reklamní cookies">Reklamní cookies</a></li>                </ul>
+
+                <div id="dcb-technical" class="dcb-tab dcb-tab-active"><div class="dcb-title">Technické cookies</div><!-- /.dcb-title --><div class="dcb-content"><p>Tyto soubory cookies jsou nezbytné pro správné fungování našich webových stránek, proto je není možné vypnout. Váš prohlížeč můžete nastavit tak, aby tyto soubory cookies blokoval. Upozorňujeme vás, že v takovém případě některé části webových stránek nebudou fungovat.</p><p>Podrobné informace o jednotlivých cookies a jejich účelu jsou uvedeny v <a href="https://gymnaziumfuturum.cz/zasady-zpracovani-osobnich-udaju/" target="_blank">Zásadách ochrany osobních údajů</a>.</p></div><!-- /.dcb-content --><div class="dcb-cookies-list"><div class="dcb-title">Jednotlivé soubory cookies:</div><!-- /.dcb-title --><table><thead><tr><th>Služba</th><th>Zpracovatel</th><th>Označení cookies</th><th>&nbsp;</th></tr></thead><tbody><tr><td data-title="Služba">Dynamic Cookies Bar</td><td data-title="Zpracovatel"></td><td data-title="Označení cookies">dcb_dsv, dcb_config</td><td>Aktivní</td></tr><tr><td data-title="Služba">Google reCaptcha</td><td data-title="Zpracovatel">Google LLC - 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States</td><td data-title="Označení cookies">_GRECAPTCHA</td><td>Aktivní</td></tr><tr><td data-title="Služba">Google Tag Manager</td><td data-title="Zpracovatel">Google LLC - 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States</td><td data-title="Označení cookies">cookiePreferences</td><td>Aktivní</td></tr></tbody></table></div><!-- /.dcb-cookies-list --></div><!-- /#dcb-technical.dcb-tab --><div id="dcb-analytic" class="dcb-tab"><div class="dcb-title">Analytické cookies</div><!-- /.dcb-title --><div class="dcb-content"><p>Tyto soubory cookies nám umožňují analyzovat využívání našich webových stránek, měřit návštěvnost a získávat další informace o provozu webových stránek. Cílem je zlepšovat výkonnost našich webových stránek.</p><p>Podrobné informace o jednotlivých cookies a jejich účelu jsou uvedeny v <a href="https://gymnaziumfuturum.cz/zasady-zpracovani-osobnich-udaju/" target="_blank">Zásadách ochrany osobních údajů</a>.</p></div><!-- /.dcb-content --><div class="dcb-cookies-list"><div class="dcb-title">Jednotlivé soubory cookies:</div><!-- /.dcb-title --><table><thead><tr><th>Služba</th><th>Zpracovatel</th><th>Označení cookies</th><th>&nbsp;</th></tr></thead><tbody><tr><td data-title="Služba">Google Analytics</td><td data-title="Zpracovatel">Google LLC - 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States</td><td data-title="Označení cookies">_ga, _ga_, _gid, _gat, _dc_gtm_, AMP_TOKEN, _gat_gtag_, _gac_, __utma, __utmt, __utmb, __utmc, __utmz, __utmv, __utmx, __utmxx</td><td><span class="dcb-switch" data-serviceid="google_analytics"><strong class="off-text">Neaktivní</strong><span class="indicator">&nbsp;</span><strong class="on-text">Aktivní</strong></span></td></tr></tbody></table></div><!-- /.dcb-cookies-list --></div><!-- /#dcb-analytic.dcb-tab --><div id="dcb-marketing" class="dcb-tab"><div class="dcb-title">Reklamní cookies</div><!-- /.dcb-title --><div class="dcb-content"><p>Tyto soubory cookies umožňují zobrazovat reklamu na základě Vašich preferencí. Využíváme je zejména proto, abychom vytvořili profil vašich zájmů a mohli se vám zobrazovat relevantní reklamy. Pokud nevyjádříte souhlas, nebudete příjemcem obsahů a reklam přizpůsobených Vašim zájmům.</p><p>Podrobné informace o jednotlivých cookies a jejich účelu jsou uvedeny v <a href="https://gymnaziumfuturum.cz/zasady-zpracovani-osobnich-udaju/" target="_blank">Zásadách ochrany osobních údajů</a>.</p></div><!-- /.dcb-content --><div class="dcb-cookies-list"><div class="dcb-title">Jednotlivé soubory cookies:</div><!-- /.dcb-title --><table><thead><tr><th>Služba</th><th>Zpracovatel</th><th>Označení cookies</th><th>&nbsp;</th></tr></thead><tbody><tr><td data-title="Služba">Google Ads</td><td data-title="Zpracovatel">Google LLC - 1600 Amphitheatre Parkway, Mountain View, CA 94043, United States</td><td data-title="Označení cookies">_gac_UA-*, goog_pem_mod, ads/ga-audiences, session_depth, _gac_*, google_pem_mod</td><td><span class="dcb-switch" data-serviceid="google_ads"><strong class="off-text">Neaktivní</strong><span class="indicator">&nbsp;</span><strong class="on-text">Aktivní</strong></span></td></tr><tr><td data-title="Služba">Meta pixel</td><td data-title="Zpracovatel">Meta Platforms, Inc. - Hacker Way, Menlo Park, California, United States</td><td data-title="Označení cookies">_fbp, tr, s, fr, oo, js_ver, rc, campaign_click_url</td><td><span class="dcb-switch" data-serviceid="facebook_pixel"><strong class="off-text">Neaktivní</strong><span class="indicator">&nbsp;</span><strong class="on-text">Aktivní</strong></span></td></tr></tbody></table></div><!-- /.dcb-cookies-list --></div><!-- /#dcb-marketing.dcb-tab -->
+                <div class="dcb-buttons">
+                    <a href="#" id="dcb-action-config-back" class="dcb-button-bordered">Zpět</a>
+                    <a href="#" id="dcb-action-save-config" class="dcb-button">Uložit nastavení</a>
+                </div><!-- /.dcb-buttons -->
+            </div><!-- /.dcb-config-in -->
+        </div><!-- /#dynamic-cookies-bar-config -->
+
+        <div id="dynamic-cookies-bar-icon" data-position="left" data-design-mode="minimalist"></div>
+
+    </div><!-- /#dynamic-cookies-bar -->
+    <div id="dynamic-cookies-bar-loaded-scripts"></div>
+    <!-- Custom Feeds for Instagram JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://gymnaziumfuturum.cz/wp-admin/admin-ajax.php";
+
+</script>
+<script type="text/javascript">
+  document.addEventListener('wpcf7mailsent', function(event) {
+    if ('8787' == event.detail.contactFormId) {
+      dataLayer.push({
+        "event": "nezavazna_konzultace"
+      });
+      console.log({
+        "event": "nezavazna_konzultace"
+      })
+    }
+  }, false);
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/assets/js/datepicker.min.js?ver=1.0.0" id="datepicker-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/assets/js/datepicker.cs-CZ.js?ver=1.0.0" id="datepicker-cz-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/assets/js/custom.js?ver=1.0.0" id="customjs-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.7.4" id="swv-js"></script>
+<script id="contact-form-7-js-extra">
+var wpcf7 = {"api":{"root":"https:\/\/gymnaziumfuturum.cz\/wp-json\/","namespace":"contact-form-7\/v1"}};
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.7.4" id="contact-form-7-js"></script>
+<script id="happy-elementor-addons-js-extra">
+var HappyLocalize = {"ajax_url":"https:\/\/gymnaziumfuturum.cz\/wp-admin\/admin-ajax.php","nonce":"c755e872e0","pdf_js_lib":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/happy-elementor-addons\/assets\/vendor\/pdfjs\/lib"};
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/happy-elementor-addons/assets/js/happy-addons.min.js?ver=3.8.7" id="happy-elementor-addons-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/kalendar/assets/js/init.js?ver=2.6.1" id="kalendar-plugin-js-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/themes/hello-elementor-child/kalendar/assets/js/owl.carousel.min.js?ver=2.6.1" id="kalendar-plugin-owlcarousel-js"></script>
+<script id="wpcf7cf-scripts-js-extra">
+var wpcf7cf_global_settings = {"ajaxurl":"https:\/\/gymnaziumfuturum.cz\/wp-admin\/admin-ajax.php"};
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/cf7-conditional-fields/js/scripts.js?ver=2.3.10" id="wpcf7cf-scripts-js"></script>
+<script id="eael-general-js-extra">
+var localize = {"ajaxurl":"https:\/\/gymnaziumfuturum.cz\/wp-admin\/admin-ajax.php","nonce":"479b0d023a","i18n":{"added":"Added ","compare":"Compare","loading":"Loading..."},"eael_translate_text":{"required_text":"is a required field","invalid_text":"Invalid","billing_text":"Billing","shipping_text":"Shipping","fg_mfp_counter_text":"of"},"page_permalink":"","cart_redirectition":"","cart_page_url":"","el_breakpoints":{"mobile":{"label":"Mobil na v\u00fd\u0161ku","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobil na \u0161\u00ed\u0159ku","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet na v\u00fd\u0161ku","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet na \u0161\u00ed\u0159ku","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Notebook","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u0160iroko\u00fahl\u00fd","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}};
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=5.9.9" id="eael-general-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.0.1" id="smartmenus-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.16.0" id="elementor-pro-webpack-runtime-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.16.0" id="elementor-webpack-runtime-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.16.0" id="elementor-frontend-modules-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2" id="wp-polyfill-inert-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.14.0" id="regenerator-runtime-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" id="wp-polyfill-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/dist/hooks.min.js?ver=c6aec9a8d4e5a5d543a1" id="wp-hooks-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/dist/i18n.min.js?ver=7701b0c3857f914212ef" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/gymnaziumfuturum.cz\/wp-admin\/admin-ajax.php","nonce":"714850958e","urls":{"assets":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/gymnaziumfuturum.cz\/wp-json\/"},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"}},
+"facebook_sdk":{"lang":"cs_CZ","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.16.0" id="elementor-pro-frontend-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2" id="elementor-waypoints-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2" id="jquery-ui-core-js"></script>
+<script id="elementor-frontend-js-extra">
+var uael_particles_script = {"uael_particles_url":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/min-js\/uael-particles.min.js","particles_url":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/lib\/particles\/particles.min.js","snowflakes_image":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/snowflake.svg","gift":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/gift.png","tree":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/tree.png","skull":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/skull.png","ghost":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/ghost.png","moon":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/moon.png","bat":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/bat.png","pumpkin":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/ultimate-elementor\/assets\/img\/pumpkin.png"};
+</script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Sd\u00edlet na Facebooku","shareOnTwitter":"Sd\u00edlet na Twitteru","pinIt":"P\u0159ipnout na Pintereset","download":"St\u00e1hnout","downloadImage":"St\u00e1hnout obr\u00e1zek","fullscreen":"Cel\u00e1 obrazovka","zoom":"P\u0159ibl\u00ed\u017een\u00ed","share":"Sd\u00edlet","playVideo":"P\u0159ehr\u00e1t video","previous":"P\u0159edchoz\u00ed","next":"Dal\u0161\u00ed","close":"Zav\u0159\u00edt","a11yCarouselWrapperAriaLabel":"Carousel | Horizontal scrolling: Arrow Left & Right","a11yCarouselPrevSlideMessage":"P\u0159edchoz\u00ed sn\u00edmek","a11yCarouselNextSlideMessage":"Dal\u0161\u00ed sn\u00edmek","a11yCarouselFirstSlideMessage":"Toto je prvn\u00ed sn\u00edmek","a11yCarouselLastSlideMessage":"Toto je posledn\u00ed sn\u00edmek","a11yCarouselPaginationBulletMessage":"P\u0159ej\u00edt na sn\u00edmek"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobil na v\u00fd\u0161ku","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobil na \u0161\u00ed\u0159ku","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet na v\u00fd\u0161ku","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet na \u0161\u00ed\u0159ku","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Notebook","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"\u0160iroko\u00fahl\u00fd","value":2400,"default_value":2400,"direction":"min","is_enabled":false}}},
+"version":"3.16.0","is_static":false,"experimentalFeatures":{"e_dom_optimization":true,"e_optimized_assets_loading":true,"e_optimized_css_loading":true,"additional_custom_breakpoints":true,"container":true,"theme_builder_v2":true,"landing-pages":true,"page-transitions":true,"form-submissions":true,"e_scroll_snap":true},"urls":{"assets":"https:\/\/gymnaziumfuturum.cz\/wp-content\/plugins\/elementor\/assets\/"},"swiperClass":"swiper-container","settings":{"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":0,"title":"Str\u00e1nka nenalezena - Gymn\u00e1zium Futurum","excerpt":""}};
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.16.0" id="elementor-frontend-js"></script>
+<script id="elementor-frontend-js-after">
+window.scope_array = [];
+								window.backend = 0;
+								jQuery.cachedScript = function( url, options ) {
+									// Allow user to set any option except for dataType, cache, and url.
+									options = jQuery.extend( options || {}, {
+										dataType: "script",
+										cache: true,
+										url: url
+									});
+									// Return the jqXHR object so we can chain callbacks.
+									return jQuery.ajax( options );
+								};
+							    jQuery( window ).on( "elementor/frontend/init", function() {
+									elementorFrontend.hooks.addAction( "frontend/element_ready/global", function( $scope, $ ){
+										if ( "undefined" == typeof $scope ) {
+												return;
+										}
+										if ( $scope.hasClass( "uael-particle-yes" ) ) {
+											window.scope_array.push( $scope );
+											$scope.find(".uael-particle-wrapper").addClass("js-is-enabled");
+										}else{
+											return;
+										}
+										if(elementorFrontend.isEditMode() && $scope.find(".uael-particle-wrapper").hasClass("js-is-enabled") && window.backend == 0 ){
+											var uael_url = uael_particles_script.uael_particles_url;
+
+											jQuery.cachedScript( uael_url );
+											window.backend = 1;
+										}else if(elementorFrontend.isEditMode()){
+											var uael_url = uael_particles_script.uael_particles_url;
+											jQuery.cachedScript( uael_url ).done(function(){
+												var flag = true;
+											});
+										}
+									});
+								});
+								 jQuery( document ).on( "ready elementor/popup/show", () => {
+									if ( jQuery.find( ".uael-particle-yes" ).length < 1 ) {
+										return;
+									}
+									var uael_url = uael_particles_script.uael_particles_url;
+									jQuery.cachedScript = function( url, options ) {
+										// Allow user to set any option except for dataType, cache, and url.
+										options = jQuery.extend( options || {}, {
+											dataType: "script",
+											cache: true,
+											url: url
+										});
+										// Return the jqXHR object so we can chain callbacks.
+										return jQuery.ajax( options );
+									};
+									jQuery.cachedScript( uael_url );
+								});	
+</script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.16.0" id="pro-elements-handlers-js"></script>
+<script src="https://gymnaziumfuturum.cz/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=3.16.0" id="e-sticky-js"></script>
+
+</body>
+</html>

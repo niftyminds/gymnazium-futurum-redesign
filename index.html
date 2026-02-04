@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymnázium Futurum – Společně odhalíme Tvou jedinečnost</title>
+    <meta name="description" content="Moderní soukromé gymnázium v centru Prahy. Zahraniční výjezdy, spolupráce s firmami, individuální přístup.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="/" class="logo">
+                <img src="images/logos/logo-primary.svg" alt="Gymnázium Futurum" class="logo-image">
+            </a>
+
+            <nav class="nav" id="mainNav">
+                <a href="#program" class="nav-link">Program</a>
+                <a href="#zahranici" class="nav-link">Zahraničí</a>
+                <a href="#zivot" class="nav-link">Život na škole</a>
+                <a href="#o-nas" class="nav-link">O nás</a>
+                <a href="#kontakt" class="nav-link">Kontakt</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://ssfuturum-spalena.bakalari.cz/Login" class="bakalari-link" target="_blank" rel="noopener">
+                    BAKALÁŘI
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="images/hero/pink-terrace.jpg" alt="Moderní prostory Gymnázia Futurum" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="diagonal-accent"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Společně</span>
+                    <span class="hero-title-line">odhalíme</span>
+                    <span class="hero-title-line hero-title-accent">Tvou jedinečnost</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Gymnázium Futurum je místem, kde si budoucnost vytvoříš podle sebe
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#kontakt" class="btn btn-primary btn-large">
+                        Rezervuj zkušební den
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container">
+            <div class="trust-items">
+                <div class="trust-item">
+                    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    <span>Forbes.cz</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                    <span>35+ let zkušeností</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                    <span>Fakultní škola FF UK</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="values" id="program">
+        <div class="container">
+            <div class="values-grid">
+                <!-- Value 1 -->
+                <div class="value-card" id="zahranici">
+                    <div class="value-icon">
+                        <img src="images/icons/international.svg" alt="Mezinárodní spolupráce">
+                    </div>
+                    <h3 class="value-title">Zahraničí</h3>
+                    <p class="value-description">
+                        New York, London, Austria – zkus svět ještě na střední. Spolupracujeme s Education.cz a vysíláme studenty na zahraniční boarding schools a letní kempy.
+                    </p>
+                </div>
+
+                <!-- Value 2 -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <img src="images/icons/partnership.svg" alt="Spolupráce s firmami">
+                    </div>
+                    <h3 class="value-title">Praxe</h3>
+                    <p class="value-description">
+                        Spolupráce s reálnými firmami, ne jen učebnicemi. Žáci už na gymnáziu ovlivňují svět kolem sebe a otevírají si dveře do budoucnosti.
+                    </p>
+                </div>
+
+                <!-- Value 3 -->
+                <div class="value-card">
+                    <div class="value-icon">
+                        <img src="images/icons/career.svg" alt="Individuální přístup">
+                    </div>
+                    <h3 class="value-title">Individualita</h3>
+                    <p class="value-description">
+                        Objevíš, kým chceš být – individuální kariérní plánování. Pomáháme žákům objevovat a rozvíjet jejich silné stránky a talent.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Important To Us -->
+    <section class="core-values" id="o-nas">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Co je pro nás důležité</h2>
+                <p class="section-subtitle">
+                    Vzděláváme pro život, ne pro známky
+                </p>
+            </div>
+
+            <div class="values-content">
+                <div class="values-text">
+                    <div class="core-value-item">
+                        <div class="value-number">01</div>
+                        <h3 class="core-value-title">Důvěra a respekt</h3>
+                        <p class="core-value-description">
+                            Vytváříme klima založené na důvěře, respektu a přátelských vztazích mezi studenty, učiteli, vedením i rodiči.
+                        </p>
+                    </div>
+
+                    <div class="core-value-item">
+                        <div class="value-number">02</div>
+                        <h3 class="core-value-title">Bezpečné prostředí</h3>
+                        <p class="core-value-description">
+                            Žáci se nebojí chybovat, ptát se, tvořit a zkoumat. Chyba je příležitost k učení, ne důvod k trestu.
+                        </p>
+                    </div>
+
+                    <div class="core-value-item">
+                        <div class="value-number">03</div>
+                        <h3 class="core-value-title">Moderní přístup</h3>
+                        <p class="core-value-description">
+                            Učíme s pomocí nejmodernějších technologií a výukových metod. Naše prostory jsou funkčně vybavené s klidnými relaxačními zónami.
+                        </p>
+                    </div>
+
+                    <div class="core-value-item">
+                        <div class="value-number">04</div>
+                        <h3 class="core-value-title">Rodinná atmosféra</h3>
+                        <p class="core-value-description">
+                            Jsme otevřená, živá, moderní a stále se rozvíjející škola s rodinnou atmosférou, kde má každý své místo.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="values-visual">
+                    <div class="values-quote">
+                        <blockquote>
+                            <p class="quote-text-large">
+                                "Snažíme se, aby naši žáci dokázali už na gymnáziu ovlivňovat svět kolem sebe"
+                            </p>
+                        </blockquote>
+                    </div>
+                    <div class="values-stat-grid">
+                        <div class="stat-box">
+                            <div class="stat-value">35+</div>
+                            <div class="stat-label">let zkušeností</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">1991</div>
+                            <div class="stat-label">založeno</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">FF UK</div>
+                            <div class="stat-label">fakultní škola</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value">2025</div>
+                            <div class="stat-label">nová budova</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="social-proof-content">
+                <div class="social-proof-stat">
+                    <h2 class="stat-number">95%</h2>
+                    <p class="stat-text">studentů dostalo se na 1. volbu VŠ</p>
+                </div>
+
+                <div class="social-proof-quote">
+                    <blockquote>
+                        <p class="quote-text">
+                            "Tím, že vychovává budoucí učitele, přenáší osvícený přístup ke vzdělávání"
+                        </p>
+                        <footer class="quote-source">— Forbes.cz</footer>
+                    </blockquote>
+                </div>
+            </div>
+
+            <div class="gallery-preview" id="zivot">
+                <div class="gallery-item">
+                    <img src="images/gallery/student-life-1.jpg" alt="Život na škole" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/student-life-2.jpg" alt="Studenti Gymnázia Futurum" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/student-life-3.jpg" alt="Výuka na Gymnáziu Futurum" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- International Trips -->
+    <section class="international-trips">
+        <div class="container">
+            <h2 class="section-title">Zahraniční výjezdy</h2>
+            <p class="section-subtitle">Navštiv světová města a získej mezinárodní zkušenosti</p>
+
+            <div class="trips-grid">
+                <div class="trip-card">
+                    <div class="trip-image">
+                        <img src="images/events/new-york.png" alt="New York výjezd" loading="lazy">
+                    </div>
+                    <div class="trip-content">
+                        <h3 class="trip-title">New York</h3>
+                        <p class="trip-date">Duben 2026</p>
+                        <p class="trip-description">
+                            Poznávací výjezd do metropole, která nikdy nespí. Wall Street, Central Park, Broadway a mnoho dalšího.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-image">
+                        <img src="images/events/london.png" alt="Londýn, Oxford a Windsor" loading="lazy">
+                    </div>
+                    <div class="trip-content">
+                        <h3 class="trip-title">Londýn, Oxford & Windsor</h3>
+                        <p class="trip-date">10–13.3.2026</p>
+                        <p class="trip-description">
+                            Objevte britskou historii a kulturu. Královský Windsor, akademický Oxford a pulzující Londýn.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="trip-card">
+                    <div class="trip-image">
+                        <img src="images/events/austria.png" alt="Rakousko výjezd" loading="lazy">
+                    </div>
+                    <div class="trip-content">
+                        <h3 class="trip-title">Rakousko</h3>
+                        <p class="trip-date">Březen 2026</p>
+                        <p class="trip-description">
+                            Alpské Rakousko – příroda, kultura a historie sousední země.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Jak to funguje</h2>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3 class="step-title">Rezervuj zkušební den</h3>
+                    <p class="step-description">Kontaktuj nás a domluvíme si termín, který ti vyhovuje</p>
+                </div>
+
+                <div class="step-connector"></div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3 class="step-title">Vyzkoušej si Futurum</h3>
+                    <p class="step-description">Stráví jeden den s našimi studenty a učiteli</p>
+                </div>
+
+                <div class="step-connector"></div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3 class="step-title">Rozhodneš se</h3>
+                    <p class="step-description">Bez tlaku, bez stresu – rozhodneš se, co je pro tebe nejlepší</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="cta-background">
+            <div class="cta-gradient"></div>
+        </div>
+
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Přejít můžeš i teď</h2>
+                <p class="cta-text">
+                    Pro školní rok 25/26 jsme otevřeli novou moderní budovu v centru Prahy
+                </p>
+
+                <div class="cta-actions">
+                    <a href="#kontakt" class="btn btn-primary btn-large">
+                        Rezervuj zkušební den
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="tel:+420770199919" class="btn btn-secondary btn-large">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        +420 770 199 919
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners">
+        <div class="container">
+            <h2 class="section-title-small">Naši partneři</h2>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <img src="images/partners/education-cz.svg" alt="Education.cz" loading="lazy">
+                </div>
+                <div class="partner-logo">
+                    <img src="images/partners/aau.webp" alt="Anglo-American University" loading="lazy">
+                </div>
+                <div class="partner-logo">
+                    <img src="images/partners/t2a.svg" alt="T2A" loading="lazy">
+                </div>
+                <div class="partner-logo">
+                    <img src="images/partners/forbes.svg" alt="Forbes.cz" loading="lazy">
+                </div>
+                <div class="partner-logo">
+                    <img src="images/partners/medium.svg" alt="Medium.seznam.cz" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="kontakt">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-text">Gymnázium</span>
+                        <span class="logo-accent">Futurum</span>
+                    </div>
+                    <p class="footer-tagline">Vzdělání pro budoucnost</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Kontakt</h4>
+                    <address class="footer-address">
+                        <p>Spálená 75/16</p>
+                        <p>110 00 Praha 1</p>
+                        <p><a href="mailto:info@gymnaziumfuturum.cz">info@gymnaziumfuturum.cz</a></p>
+                        <p><a href="tel:+420770199919">+420 770 199 919</a></p>
+                    </address>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-heading">Sledujte nás</h4>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/spgs_futurum/" target="_blank" rel="noopener" class="social-link">
+                            Instagram
+                        </a>
+                        <a href="https://www.facebook.com/SpgsFuturumPraha" target="_blank" rel="noopener" class="social-link">
+                            Facebook
+                        </a>
+                        <a href="https://www.linkedin.com/company/gymnázium-futurum/" target="_blank" rel="noopener" class="social-link">
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gymnázium Futurum. Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
